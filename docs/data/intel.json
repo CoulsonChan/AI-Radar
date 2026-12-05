@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-04T01:13:39.715Z",
+  "generatedAt": "2026-12-05T08:03:05.477Z",
   "mode": "live",
   "gold": {
     "id": "au9999",
     "symbol": "AU9999",
     "source": "上金所 Au99.99",
-    "price": 802,
-    "previousClose": 786,
-    "open": 800,
-    "high": 809.99,
-    "low": 798,
-    "change": 16,
-    "changePercent": 2.04,
+    "price": 806.32,
+    "previousClose": 782.49,
+    "open": 786.5,
+    "high": 809,
+    "low": 779,
+    "change": 23.83,
+    "changePercent": 3.05,
     "unit": "CNY/g",
-    "updatedAt": "2026-12-04T01:13:23.000Z",
+    "updatedAt": "2026-12-04T18:29:54.000Z",
     "status": "live"
   },
   "goldMarket": {
@@ -21,15 +21,15 @@
       "id": "au9999",
       "symbol": "AU9999",
       "source": "上金所 Au99.99",
-      "price": 802,
-      "previousClose": 786,
-      "open": 800,
-      "high": 809.99,
-      "low": 798,
-      "change": 16,
-      "changePercent": 2.04,
+      "price": 806.32,
+      "previousClose": 782.49,
+      "open": 786.5,
+      "high": 809,
+      "low": 779,
+      "change": 23.83,
+      "changePercent": 3.05,
       "unit": "CNY/g",
-      "updatedAt": "2026-12-04T01:13:23.000Z",
+      "updatedAt": "2026-12-04T18:29:54.000Z",
       "status": "live"
     },
     "secondary": [
@@ -37,509 +37,749 @@
         "id": "autd",
         "symbol": "AUTD",
         "source": "黄金 T+D",
-        "price": 801.77,
-        "previousClose": 785.2,
-        "open": 799.35,
-        "high": 809.33,
-        "low": 797.95,
-        "change": 16.57,
-        "changePercent": 2.21,
+        "price": 806,
+        "previousClose": 781.73,
+        "open": 784.8,
+        "high": 808.4,
+        "low": 779,
+        "change": 24.27,
+        "changePercent": 1.53,
         "unit": "CNY/g",
-        "updatedAt": "2026-12-04T01:13:24.000Z",
+        "updatedAt": "2026-12-04T18:29:59.000Z",
         "status": "live"
       },
       {
         "id": "xau-usd",
         "symbol": "XAU",
         "source": "伦敦现货金",
-        "price": 3741.52,
+        "price": 3795.15,
         "previousClose": 3733.56,
         "open": 3730.65,
-        "high": 3754.01,
-        "low": 3726.49,
-        "change": 7.96,
-        "changePercent": 0.21,
+        "high": 3796.7,
+        "low": 3630.82,
+        "change": 61.59,
+        "changePercent": 1.65,
         "unit": "USD/oz",
-        "updatedAt": "2026-12-04T01:13:24.000Z",
+        "updatedAt": "2026-12-04T21:59:00.000Z",
         "status": "live"
       },
       {
         "id": "comex-gold",
         "symbol": "GC00Y",
         "source": "COMEX 黄金",
-        "price": 3776,
+        "price": 3820.1,
         "previousClose": 3770.9,
         "open": 3759.1,
-        "high": 3777.2,
-        "low": 3750.9,
-        "change": 5.1,
-        "changePercent": 0.14,
+        "high": 3821.8,
+        "low": 3653.6,
+        "change": 49.2,
+        "changePercent": 1.3,
         "unit": "USD/oz",
-        "updatedAt": "2026-12-04T01:03:25.000Z",
+        "updatedAt": "2026-12-04T22:00:00.000Z",
         "status": "live"
       }
     ],
     "history": [
       {
-        "time": "2026-12-02 20:00",
-        "price": 779
+        "time": "2026-12-04 20:00",
+        "price": 782.49
       },
       {
-        "time": "2026-12-02 20:05",
-        "price": 778
+        "time": "2026-12-04 20:05",
+        "price": 782.49
       },
       {
-        "time": "2026-12-02 20:10",
-        "price": 779
+        "time": "2026-12-04 20:10",
+        "price": 786.5
       },
       {
-        "time": "2026-12-02 20:15",
-        "price": 778.01
+        "time": "2026-12-04 20:15",
+        "price": 786.5
       },
       {
-        "time": "2026-12-02 20:20",
-        "price": 778.06
-      },
-      {
-        "time": "2026-12-02 20:25",
-        "price": 778.2
-      },
-      {
-        "time": "2026-12-02 20:30",
-        "price": 778.11
-      },
-      {
-        "time": "2026-12-02 20:35",
-        "price": 778.12
-      },
-      {
-        "time": "2026-12-02 20:40",
-        "price": 778.2
-      },
-      {
-        "time": "2026-12-02 20:45",
-        "price": 778.55
-      },
-      {
-        "time": "2026-12-02 20:50",
-        "price": 779
-      },
-      {
-        "time": "2026-12-02 20:55",
-        "price": 780.05
-      },
-      {
-        "time": "2026-12-02 21:00",
-        "price": 780.98
-      },
-      {
-        "time": "2026-12-02 21:05",
-        "price": 776.21
-      },
-      {
-        "time": "2026-12-02 21:10",
-        "price": 777
-      },
-      {
-        "time": "2026-12-02 21:15",
-        "price": 777.1
-      },
-      {
-        "time": "2026-12-02 21:20",
-        "price": 779.4
-      },
-      {
-        "time": "2026-12-02 21:25",
-        "price": 779.4
-      },
-      {
-        "time": "2026-12-02 21:30",
-        "price": 779.41
-      },
-      {
-        "time": "2026-12-02 21:35",
-        "price": 779.61
-      },
-      {
-        "time": "2026-12-02 21:40",
-        "price": 784
-      },
-      {
-        "time": "2026-12-02 21:45",
+        "time": "2026-12-04 20:20",
         "price": 785
       },
       {
-        "time": "2026-12-02 21:50",
-        "price": 787.4
+        "time": "2026-12-04 20:25",
+        "price": 784
       },
       {
-        "time": "2026-12-02 21:55",
-        "price": 781.1
-      },
-      {
-        "time": "2026-12-02 22:00",
-        "price": 781.1
-      },
-      {
-        "time": "2026-12-02 22:05",
-        "price": 781.1
-      },
-      {
-        "time": "2026-12-02 22:10",
+        "time": "2026-12-04 20:30",
         "price": 782.11
       },
       {
-        "time": "2026-12-02 22:15",
-        "price": 781.1
+        "time": "2026-12-04 20:35",
+        "price": 782.11
       },
       {
-        "time": "2026-12-02 22:20",
-        "price": 781
+        "time": "2026-12-04 20:40",
+        "price": 783.99
       },
       {
-        "time": "2026-12-02 22:25",
-        "price": 779
+        "time": "2026-12-04 20:45",
+        "price": 783.99
       },
       {
-        "time": "2026-12-02 22:30",
-        "price": 779.31
+        "time": "2026-12-04 20:50",
+        "price": 783.02
       },
       {
-        "time": "2026-12-02 22:35",
-        "price": 779.3
+        "time": "2026-12-04 20:55",
+        "price": 785.99
       },
       {
-        "time": "2026-12-02 22:40",
-        "price": 780
-      },
-      {
-        "time": "2026-12-02 22:45",
-        "price": 780.21
-      },
-      {
-        "time": "2026-12-02 22:50",
-        "price": 783
-      },
-      {
-        "time": "2026-12-02 22:55",
-        "price": 788.04
-      },
-      {
-        "time": "2026-12-02 23:00",
-        "price": 786
-      },
-      {
-        "time": "2026-12-02 23:05",
-        "price": 786
-      },
-      {
-        "time": "2026-12-02 23:10",
-        "price": 780.3
-      },
-      {
-        "time": "2026-12-02 23:15",
-        "price": 780.31
-      },
-      {
-        "time": "2026-12-02 23:20",
-        "price": 780.22
-      },
-      {
-        "time": "2026-12-02 23:25",
-        "price": 780.2
-      },
-      {
-        "time": "2026-12-02 23:30",
+        "time": "2026-12-04 21:00",
         "price": 784.98
       },
       {
-        "time": "2026-12-02 23:35",
-        "price": 784.98
-      },
-      {
-        "time": "2026-12-02 23:40",
-        "price": 784.98
-      },
-      {
-        "time": "2026-12-02 23:45",
-        "price": 784.98
-      },
-      {
-        "time": "2026-12-02 23:50",
-        "price": 784.98
-      },
-      {
-        "time": "2026-12-02 23:55",
-        "price": 784.98
-      },
-      {
-        "time": "2026-12-03 00:00",
-        "price": 784.98
-      },
-      {
-        "time": "2026-12-03 00:05",
-        "price": 784.98
-      },
-      {
-        "time": "2026-12-03 00:10",
-        "price": 784.98
-      },
-      {
-        "time": "2026-12-03 00:15",
+        "time": "2026-12-04 21:05",
         "price": 782
       },
       {
-        "time": "2026-12-03 00:20",
-        "price": 782
+        "time": "2026-12-04 21:10",
+        "price": 782.48
       },
       {
-        "time": "2026-12-03 00:25",
-        "price": 782
+        "time": "2026-12-04 21:15",
+        "price": 781.98
       },
       {
-        "time": "2026-12-03 00:30",
-        "price": 782
+        "time": "2026-12-04 21:20",
+        "price": 781.99
       },
       {
-        "time": "2026-12-03 00:35",
-        "price": 782
+        "time": "2026-12-04 21:25",
+        "price": 782.99
       },
       {
-        "time": "2026-12-03 00:40",
-        "price": 781.5
+        "time": "2026-12-04 21:30",
+        "price": 782.99
       },
       {
-        "time": "2026-12-03 00:45",
-        "price": 781.5
+        "time": "2026-12-04 21:35",
+        "price": 792
       },
       {
-        "time": "2026-12-03 00:50",
-        "price": 781.5
+        "time": "2026-12-04 21:40",
+        "price": 795.98
       },
       {
-        "time": "2026-12-03 00:55",
-        "price": 781.5
+        "time": "2026-12-04 21:45",
+        "price": 792.1
       },
       {
-        "time": "2026-12-03 01:00",
-        "price": 781.5
+        "time": "2026-12-04 21:50",
+        "price": 795
       },
       {
-        "time": "2026-12-03 01:05",
-        "price": 781.5
+        "time": "2026-12-04 21:55",
+        "price": 794.01
       },
       {
-        "time": "2026-12-03 01:10",
-        "price": 781.5
+        "time": "2026-12-04 22:00",
+        "price": 797.98
       },
       {
-        "time": "2026-12-03 01:15",
-        "price": 781.5
+        "time": "2026-12-04 22:05",
+        "price": 794.13
       },
       {
-        "time": "2026-12-03 01:20",
-        "price": 781.5
+        "time": "2026-12-04 22:10",
+        "price": 795.21
       },
       {
-        "time": "2026-12-03 01:25",
-        "price": 781.5
+        "time": "2026-12-04 22:15",
+        "price": 800
       },
       {
-        "time": "2026-12-03 01:30",
-        "price": 781.5
+        "time": "2026-12-04 22:20",
+        "price": 795.55
       },
       {
-        "time": "2026-12-03 01:35",
-        "price": 781.5
+        "time": "2026-12-04 22:25",
+        "price": 795.14
       },
       {
-        "time": "2026-12-03 01:40",
-        "price": 781.5
+        "time": "2026-12-04 22:30",
+        "price": 796
       },
       {
-        "time": "2026-12-03 01:45",
-        "price": 781.5
+        "time": "2026-12-04 22:35",
+        "price": 796.6
       },
       {
-        "time": "2026-12-03 01:50",
-        "price": 781.5
+        "time": "2026-12-04 22:40",
+        "price": 796.5
       },
       {
-        "time": "2026-12-03 01:55",
-        "price": 781.5
+        "time": "2026-12-04 22:45",
+        "price": 800
       },
       {
-        "time": "2026-12-03 02:00",
-        "price": 781.5
+        "time": "2026-12-04 22:50",
+        "price": 800
       },
       {
-        "time": "2026-12-03 02:05",
-        "price": 781.5
+        "time": "2026-12-04 22:55",
+        "price": 801
       },
       {
-        "time": "2026-12-03 02:10",
-        "price": 781.5
+        "time": "2026-12-04 23:00",
+        "price": 798
       },
       {
-        "time": "2026-12-03 02:15",
-        "price": 781.5
+        "time": "2026-12-04 23:05",
+        "price": 797.5
       },
       {
-        "time": "2026-12-03 02:20",
-        "price": 781.5
+        "time": "2026-12-04 23:10",
+        "price": 797.5
       },
       {
-        "time": "2026-12-03 02:25",
-        "price": 781.5
+        "time": "2026-12-04 23:15",
+        "price": 797.5
       },
       {
-        "time": "2026-12-03 02:29",
-        "price": 781.5
+        "time": "2026-12-04 23:20",
+        "price": 797.5
+      },
+      {
+        "time": "2026-12-04 23:25",
+        "price": 797
+      },
+      {
+        "time": "2026-12-04 23:30",
+        "price": 795.51
+      },
+      {
+        "time": "2026-12-04 23:35",
+        "price": 797.98
+      },
+      {
+        "time": "2026-12-04 23:40",
+        "price": 798.5
+      },
+      {
+        "time": "2026-12-04 23:45",
+        "price": 798.5
+      },
+      {
+        "time": "2026-12-04 23:50",
+        "price": 800
+      },
+      {
+        "time": "2026-12-04 23:55",
+        "price": 800
+      },
+      {
+        "time": "2026-12-05 00:00",
+        "price": 800
+      },
+      {
+        "time": "2026-12-05 00:05",
+        "price": 800
+      },
+      {
+        "time": "2026-12-05 00:10",
+        "price": 803
+      },
+      {
+        "time": "2026-12-05 00:15",
+        "price": 809
+      },
+      {
+        "time": "2026-12-05 00:20",
+        "price": 809
+      },
+      {
+        "time": "2026-12-05 00:25",
+        "price": 809
+      },
+      {
+        "time": "2026-12-05 00:30",
+        "price": 809
+      },
+      {
+        "time": "2026-12-05 00:35",
+        "price": 809
+      },
+      {
+        "time": "2026-12-05 00:40",
+        "price": 809
+      },
+      {
+        "time": "2026-12-05 00:45",
+        "price": 809
+      },
+      {
+        "time": "2026-12-05 00:50",
+        "price": 809
+      },
+      {
+        "time": "2026-12-05 00:55",
+        "price": 809
+      },
+      {
+        "time": "2026-12-05 01:00",
+        "price": 809
+      },
+      {
+        "time": "2026-12-05 01:05",
+        "price": 807
+      },
+      {
+        "time": "2026-12-05 01:10",
+        "price": 807
+      },
+      {
+        "time": "2026-12-05 01:15",
+        "price": 807
+      },
+      {
+        "time": "2026-12-05 01:20",
+        "price": 807
+      },
+      {
+        "time": "2026-12-05 01:25",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 01:30",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 01:35",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 01:40",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 01:45",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 01:50",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 01:55",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 02:00",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 02:05",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 02:10",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 02:15",
+        "price": 805
+      },
+      {
+        "time": "2026-12-05 02:20",
+        "price": 806.32
+      },
+      {
+        "time": "2026-12-05 02:25",
+        "price": 806.32
+      },
+      {
+        "time": "2026-12-05 02:29",
+        "price": 806.32
       }
     ],
     "refreshSeconds": 60,
     "sourceUrl": "https://www.sge.com.cn/sjzx/yshqbg",
-    "checkedAt": "2026-12-04T01:13:35.577Z",
+    "checkedAt": "2026-12-05T08:02:59.949Z",
     "status": "live"
   },
   "products": [
     {
-      "id": "swarovski-new-in:5754178",
-      "productId": "5754178",
+      "id": "swarovski-new-in:5732106",
+      "productId": "5732106",
       "storeId": "swarovski-new-in",
       "brand": "Swarovski",
       "storeName": "Swarovski 新品上市",
       "platform": "品牌官网",
-      "title": "Chroma 手镯, 混合切割, 星星, 白色, 镀铑",
-      "price": 1700,
-      "currency": "CNY",
-      "priceLabel": "1,700 元",
-      "url": "https://www.swarovski.com.cn/zh-CN/p-M5754179/Chroma-%E6%89%8B%E9%95%AF-%E6%B7%B7%E5%90%88%E5%88%87%E5%89%B2-%E6%98%9F%E6%98%9F-%E7%99%BD%E8%89%B2-%E9%95%80%E9%93%91?variantID=5754178",
-      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5754178_png/chroma-%E6%89%8B%E9%95%AF--%E6%B7%B7%E5%90%88%E5%88%87%E5%89%B2--%E6%98%9F%E6%98%9F--%E7%99%BD%E8%89%B2--%E9%95%80%E9%93%91-swarovski-5754178.png",
-      "listedOrder": 2,
-      "sourcePublishedAt": null,
-      "firstSeenAt": "2026-12-04T01:13:39.113Z",
-      "lastSeenAt": "2026-12-04T01:13:39.113Z",
-      "isNew": true,
-      "official": true
-    },
-    {
-      "id": "swarovski-new-in:5745016",
-      "productId": "5745016",
-      "storeId": "swarovski-new-in",
-      "brand": "Swarovski",
-      "storeName": "Swarovski 新品上市",
-      "platform": "品牌官网",
-      "title": "Swarovski Classica 水滴形耳环, 圆形切割, 白色, 925 银",
-      "price": 2000,
-      "currency": "CNY",
-      "priceLabel": "2,000 元",
-      "url": "https://www.swarovski.com.cn/zh-CN/p-M5745016/Swarovski-Classica-%E6%B0%B4%E6%BB%B4%E5%BD%A2%E8%80%B3%E7%8E%AF-%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2-%E7%99%BD%E8%89%B2-925-%E9%93%B6?variantID=5745016",
-      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5745016_png/swarovski-classica-%E6%B0%B4%E6%BB%B4%E5%BD%A2%E8%80%B3%E7%8E%AF--%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2--%E7%99%BD%E8%89%B2--925-%E9%93%B6-swarovski-5745016.png",
-      "listedOrder": 3,
-      "sourcePublishedAt": null,
-      "firstSeenAt": "2026-12-04T01:13:39.113Z",
-      "lastSeenAt": "2026-12-04T01:13:39.113Z",
-      "isNew": true,
-      "official": true
-    },
-    {
-      "id": "swarovski-new-in:5746375",
-      "productId": "5746375",
-      "storeId": "swarovski-new-in",
-      "brand": "Swarovski",
-      "storeName": "Swarovski 新品上市",
-      "platform": "品牌官网",
-      "title": "Matrix octagon 腕表, 真皮表带, 玫瑰金色调, 玫瑰金色调润饰",
-      "price": 4000,
-      "currency": "CNY",
-      "priceLabel": "4,000 元",
-      "url": "https://www.swarovski.com.cn/zh-CN/p-M5746375/Matrix-octagon-%E8%85%95%E8%A1%A8-%E7%9C%9F%E7%9A%AE%E8%A1%A8%E5%B8%A6-%E7%8E%AB%E7%91%B0%E9%87%91%E8%89%B2%E8%B0%83-%E7%8E%AB%E7%91%B0%E9%87%91%E8%89%B2%E8%B0%83%E6%B6%A6%E9%A5%B0?variantID=5746375",
-      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5746375_png/matrix-octagon-%E8%85%95%E8%A1%A8--%E7%9C%9F%E7%9A%AE%E8%A1%A8%E5%B8%A6--%E7%8E%AB%E7%91%B0%E9%87%91%E8%89%B2%E8%B0%83--%E7%8E%AB%E7%91%B0%E9%87%91%E8%89%B2%E8%B0%83%E6%B6%A6%E9%A5%B0-swarovski-5746375.png",
-      "listedOrder": 4,
-      "sourcePublishedAt": null,
-      "firstSeenAt": "2026-12-04T01:13:39.113Z",
-      "lastSeenAt": "2026-12-04T01:13:39.113Z",
-      "isNew": true,
-      "official": true
-    },
-    {
-      "id": "swarovski-new-in:5764188",
-      "productId": "5764188",
-      "storeId": "swarovski-new-in",
-      "brand": "Swarovski",
-      "storeName": "Swarovski 新品上市",
-      "platform": "品牌官网",
-      "title": "Mesmera 链坠, 榄尖形切割, 白色, 玫瑰金色饰面",
-      "price": 1700,
-      "currency": "CNY",
-      "priceLabel": "1,700 元",
-      "url": "https://www.swarovski.com.cn/zh-CN/p-M5759837/Mesmera-%E9%93%BE%E5%9D%A0-%E6%A6%84%E5%B0%96%E5%BD%A2%E5%88%87%E5%89%B2-%E7%99%BD%E8%89%B2-%E7%8E%AB%E7%91%B0%E9%87%91%E8%89%B2%E9%A5%B0%E9%9D%A2?variantID=5764188",
-      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5764188_png/mesmera-%E9%93%BE%E5%9D%A0--%E6%A6%84%E5%B0%96%E5%BD%A2%E5%88%87%E5%89%B2--%E7%99%BD%E8%89%B2--%E7%8E%AB%E7%91%B0%E9%87%91%E8%89%B2%E9%A5%B0%E9%9D%A2-swarovski-5764188.png",
-      "listedOrder": 5,
-      "sourcePublishedAt": null,
-      "firstSeenAt": "2026-12-04T01:13:39.113Z",
-      "lastSeenAt": "2026-12-04T01:13:39.113Z",
-      "isNew": true,
-      "official": true
-    },
-    {
-      "id": "swarovski-new-in:5748013",
-      "productId": "5748013",
-      "storeId": "swarovski-new-in",
-      "brand": "Swarovski",
-      "storeName": "Swarovski 新品上市",
-      "platform": "品牌官网",
-      "title": "Mesmera 开口戒指, 仿水晶仿珍珠，榄尖形切割, 白色, 镀铑",
-      "price": 1500,
-      "currency": "CNY",
-      "priceLabel": "1,500 元",
-      "url": "https://www.swarovski.com.cn/zh-CN/p-M5748012/Mesmera-%E5%BC%80%E5%8F%A3%E6%88%92%E6%8C%87-%E4%BB%BF%E6%B0%B4%E6%99%B6%E4%BB%BF%E7%8F%8D%E7%8F%A0-%E6%A6%84%E5%B0%96%E5%BD%A2%E5%88%87%E5%89%B2-%E7%99%BD%E8%89%B2-%E9%95%80%E9%93%91?variantID=5748013",
-      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5748013_png/mesmera-%E5%BC%80%E5%8F%A3%E6%88%92%E6%8C%87--%E4%BB%BF%E6%B0%B4%E6%99%B6%E4%BB%BF%E7%8F%8D%E7%8F%A0%EF%BC%8C%E6%A6%84%E5%B0%96%E5%BD%A2%E5%88%87%E5%89%B2--%E7%99%BD%E8%89%B2--%E9%95%80%E9%93%91-swarovski-5748013.png",
-      "listedOrder": 6,
-      "sourcePublishedAt": null,
-      "firstSeenAt": "2026-12-04T01:13:39.113Z",
-      "lastSeenAt": "2026-12-04T01:13:39.113Z",
-      "isNew": true,
-      "official": true
-    },
-    {
-      "id": "swarovski-new-in:5763822",
-      "productId": "5763822",
-      "storeId": "swarovski-new-in",
-      "brand": "Swarovski",
-      "storeName": "Swarovski 新品上市",
-      "platform": "品牌官网",
-      "title": "Matrix 夹式耳环, 圆形切割, 白色, 玫瑰金色饰面",
+      "title": "Kris 小熊 — 月亮挂饰，白色",
       "price": 1200,
       "currency": "CNY",
       "priceLabel": "1,200 元",
-      "url": "https://www.swarovski.com.cn/zh-CN/p-M5763822/Matrix-%E5%A4%B9%E5%BC%8F%E8%80%B3%E7%8E%AF-%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2-%E7%99%BD%E8%89%B2-%E7%8E%AB%E7%91%B0%E9%87%91%E8%89%B2%E9%A5%B0%E9%9D%A2?variantID=5763822",
-      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5763822_png/matrix-%E5%A4%B9%E5%BC%8F%E8%80%B3%E7%8E%AF--%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2--%E7%99%BD%E8%89%B2--%E7%8E%AB%E7%91%B0%E9%87%91%E8%89%B2%E9%A5%B0%E9%9D%A2-swarovski-5763822.png",
-      "listedOrder": 7,
+      "url": "https://www.swarovski.com.cn/zh-CN/p-M5732106/Kris-%E5%B0%8F%E7%86%8A-%E6%9C%88%E4%BA%AE%E6%8C%82%E9%A5%B0-%E7%99%BD%E8%89%B2?variantID=5732106",
+      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5732106_png/kris-%E5%B0%8F%E7%86%8A-%E2%80%94-%E6%9C%88%E4%BA%AE%E6%8C%82%E9%A5%B0%EF%BC%8C%E7%99%BD%E8%89%B2-swarovski-5732106.png",
+      "listedOrder": 1,
       "sourcePublishedAt": null,
-      "firstSeenAt": "2026-12-04T01:13:39.113Z",
-      "lastSeenAt": "2026-12-04T01:13:39.113Z",
+      "firstSeenAt": "2026-12-05T08:03:05.476Z",
+      "lastSeenAt": "2026-12-05T08:03:05.476Z",
       "isNew": true,
       "official": true
     },
     {
-      "id": "swarovski-new-in:5749366",
-      "productId": "5749366",
+      "id": "swarovski-new-in:5754347",
+      "productId": "5754347",
       "storeId": "swarovski-new-in",
       "brand": "Swarovski",
       "storeName": "Swarovski 新品上市",
       "platform": "品牌官网",
-      "title": "Hyperbola 穿孔耳环, 圆形切割, 白色, 混合金属润饰",
-      "price": 1700,
+      "title": "Swan 链坠, 混合切割, 天鹅, 白色, 镀铑",
+      "price": 950,
       "currency": "CNY",
-      "priceLabel": "1,700 元",
-      "url": "https://www.swarovski.com.cn/zh-CN/p-M5749366/Hyperbola-%E7%A9%BF%E5%AD%94%E8%80%B3%E7%8E%AF-%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2-%E7%99%BD%E8%89%B2-%E6%B7%B7%E5%90%88%E9%87%91%E5%B1%9E%E6%B6%A6%E9%A5%B0?variantID=5749366",
-      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5749366_png/hyperbola-%E7%A9%BF%E5%AD%94%E8%80%B3%E7%8E%AF--%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2--%E7%99%BD%E8%89%B2--%E6%B7%B7%E5%90%88%E9%87%91%E5%B1%9E%E6%B6%A6%E9%A5%B0-swarovski-5749366.png",
+      "priceLabel": "950 元",
+      "url": "https://www.swarovski.com.cn/zh-CN/p-M5754347/Swan-%E9%93%BE%E5%9D%A0-%E6%B7%B7%E5%90%88%E5%88%87%E5%89%B2-%E5%A4%A9%E9%B9%85-%E7%99%BD%E8%89%B2-%E9%95%80%E9%93%91?variantID=5754347",
+      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5754347_png/swan-%E9%93%BE%E5%9D%A0--%E6%B7%B7%E5%90%88%E5%88%87%E5%89%B2--%E5%A4%A9%E9%B9%85--%E7%99%BD%E8%89%B2--%E9%95%80%E9%93%91-swarovski-5754347.png",
+      "listedOrder": 2,
+      "sourcePublishedAt": null,
+      "firstSeenAt": "2026-12-05T08:03:05.476Z",
+      "lastSeenAt": "2026-12-05T08:03:05.476Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "swarovski-new-in:5742581",
+      "productId": "5742581",
+      "storeId": "swarovski-new-in",
+      "brand": "Swarovski",
+      "storeName": "Swarovski 新品上市",
+      "platform": "品牌官网",
+      "title": "Swarovski Classica 开口戒指, 圆形切割, 白色, 925 银",
+      "price": 1600,
+      "currency": "CNY",
+      "priceLabel": "1,600 元",
+      "url": "https://www.swarovski.com.cn/zh-CN/p-M5742582/Swarovski-Classica-%E5%BC%80%E5%8F%A3%E6%88%92%E6%8C%87-%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2-%E7%99%BD%E8%89%B2-925-%E9%93%B6?variantID=5742581",
+      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5742581_png/swarovski-classica-%E5%BC%80%E5%8F%A3%E6%88%92%E6%8C%87--%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2--%E7%99%BD%E8%89%B2--925-%E9%93%B6-swarovski-5742581.png",
+      "listedOrder": 3,
+      "sourcePublishedAt": null,
+      "firstSeenAt": "2026-12-05T08:03:05.476Z",
+      "lastSeenAt": "2026-12-05T08:03:05.476Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "swarovski-new-in:5752851",
+      "productId": "5752851",
+      "storeId": "swarovski-new-in",
+      "brand": "Swarovski",
+      "storeName": "Swarovski 新品上市",
+      "platform": "品牌官网",
+      "title": "Hyperbola 项链, 圆形切割, 白色, 混合金属润饰",
+      "price": 3500,
+      "currency": "CNY",
+      "priceLabel": "3,500 元",
+      "url": "https://www.swarovski.com.cn/zh-CN/p-M5752851/Hyperbola-%E9%A1%B9%E9%93%BE-%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2-%E7%99%BD%E8%89%B2-%E6%B7%B7%E5%90%88%E9%87%91%E5%B1%9E%E6%B6%A6%E9%A5%B0?variantID=5752851",
+      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5752851_png/hyperbola-%E9%A1%B9%E9%93%BE--%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2--%E7%99%BD%E8%89%B2--%E6%B7%B7%E5%90%88%E9%87%91%E5%B1%9E%E6%B6%A6%E9%A5%B0-swarovski-5752851.png",
+      "listedOrder": 4,
+      "sourcePublishedAt": null,
+      "firstSeenAt": "2026-12-05T08:03:05.476Z",
+      "lastSeenAt": "2026-12-05T08:03:05.476Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "swarovski-new-in:5754566",
+      "productId": "5754566",
+      "storeId": "swarovski-new-in",
+      "brand": "Swarovski",
+      "storeName": "Swarovski 新品上市",
+      "platform": "品牌官网",
+      "title": "Mesmera 胸针, 榄尖形切割, 白色, 镀铑",
+      "price": 1850,
+      "currency": "CNY",
+      "priceLabel": "1,850 元",
+      "url": "https://www.swarovski.com.cn/zh-CN/p-M5754566/Mesmera-%E8%83%B8%E9%92%88-%E6%A6%84%E5%B0%96%E5%BD%A2%E5%88%87%E5%89%B2-%E7%99%BD%E8%89%B2-%E9%95%80%E9%93%91?variantID=5754566",
+      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5754566_png/mesmera-%E8%83%B8%E9%92%88--%E6%A6%84%E5%B0%96%E5%BD%A2%E5%88%87%E5%89%B2--%E7%99%BD%E8%89%B2--%E9%95%80%E9%93%91-swarovski-5754566.png",
+      "listedOrder": 5,
+      "sourcePublishedAt": null,
+      "firstSeenAt": "2026-12-05T08:03:05.476Z",
+      "lastSeenAt": "2026-12-05T08:03:05.476Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "swarovski-new-in:5749209",
+      "productId": "5749209",
+      "storeId": "swarovski-new-in",
+      "brand": "Swarovski",
+      "storeName": "Swarovski 新品上市",
+      "platform": "品牌官网",
+      "title": "Vienna 链坠和胸针, 混合切割, 羽毛, 白色, 镀铑",
+      "price": 3300,
+      "currency": "CNY",
+      "priceLabel": "3,300 元",
+      "url": "https://www.swarovski.com.cn/zh-CN/p-M5749209/Vienna-%E9%93%BE%E5%9D%A0%E5%92%8C%E8%83%B8%E9%92%88-%E6%B7%B7%E5%90%88%E5%88%87%E5%89%B2-%E7%BE%BD%E6%AF%9B-%E7%99%BD%E8%89%B2-%E9%95%80%E9%93%91?variantID=5749209",
+      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5749209_png/vienna-%E9%93%BE%E5%9D%A0%E5%92%8C%E8%83%B8%E9%92%88--%E6%B7%B7%E5%90%88%E5%88%87%E5%89%B2--%E7%BE%BD%E6%AF%9B--%E7%99%BD%E8%89%B2--%E9%95%80%E9%93%91-swarovski-5749209.png",
+      "listedOrder": 6,
+      "sourcePublishedAt": null,
+      "firstSeenAt": "2026-12-05T08:03:05.476Z",
+      "lastSeenAt": "2026-12-05T08:03:05.476Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "swarovski-new-in:5752866",
+      "productId": "5752866",
+      "storeId": "swarovski-new-in",
+      "brand": "Swarovski",
+      "storeName": "Swarovski 新品上市",
+      "platform": "品牌官网",
+      "title": "Hyperbola 水滴形耳环, 圆形切割, 绳结, 白色, 混合金属润饰",
+      "price": 2000,
+      "currency": "CNY",
+      "priceLabel": "2,000 元",
+      "url": "https://www.swarovski.com.cn/zh-CN/p-M5752866/Hyperbola-%E6%B0%B4%E6%BB%B4%E5%BD%A2%E8%80%B3%E7%8E%AF-%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2-%E7%BB%B3%E7%BB%93-%E7%99%BD%E8%89%B2-%E6%B7%B7%E5%90%88%E9%87%91%E5%B1%9E%E6%B6%A6%E9%A5%B0?variantID=5752866",
+      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5752866_png/hyperbola-%E6%B0%B4%E6%BB%B4%E5%BD%A2%E8%80%B3%E7%8E%AF--%E5%9C%86%E5%BD%A2%E5%88%87%E5%89%B2--%E7%BB%B3%E7%BB%93--%E7%99%BD%E8%89%B2--%E6%B7%B7%E5%90%88%E9%87%91%E5%B1%9E%E6%B6%A6%E9%A5%B0-swarovski-5752866.png",
+      "listedOrder": 7,
+      "sourcePublishedAt": null,
+      "firstSeenAt": "2026-12-05T08:03:05.476Z",
+      "lastSeenAt": "2026-12-05T08:03:05.476Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "swarovski-new-in:5749069",
+      "productId": "5749069",
+      "storeId": "swarovski-new-in",
+      "brand": "Swarovski",
+      "storeName": "Swarovski 新品上市",
+      "platform": "品牌官网",
+      "title": "Vienna 大圈耳环, 混合切割, 白色, 镀铑",
+      "price": 1500,
+      "currency": "CNY",
+      "priceLabel": "1,500 元",
+      "url": "https://www.swarovski.com.cn/zh-CN/p-M5749069/Vienna-%E5%A4%A7%E5%9C%88%E8%80%B3%E7%8E%AF-%E6%B7%B7%E5%90%88%E5%88%87%E5%89%B2-%E7%99%BD%E8%89%B2-%E9%95%80%E9%93%91?variantID=5749069",
+      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5749069_png/vienna-%E5%A4%A7%E5%9C%88%E8%80%B3%E7%8E%AF--%E6%B7%B7%E5%90%88%E5%88%87%E5%89%B2--%E7%99%BD%E8%89%B2--%E9%95%80%E9%93%91-swarovski-5749069.png",
       "listedOrder": 8,
       "sourcePublishedAt": null,
-      "firstSeenAt": "2026-12-04T01:13:39.113Z",
-      "lastSeenAt": "2026-12-04T01:13:39.113Z",
+      "firstSeenAt": "2026-12-05T08:03:05.476Z",
+      "lastSeenAt": "2026-12-05T08:03:05.476Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "baublebar-new-arrivals:10489535037524",
+      "productId": "10489535037524",
+      "storeId": "baublebar-new-arrivals",
+      "brand": "BaubleBar",
+      "storeName": "BaubleBar New Arrivals",
+      "platform": "品牌官网",
+      "title": "Jill Semi-Precious Beaded Necklace - Labradorite",
+      "price": 88,
+      "currency": "USD",
+      "priceLabel": "US$ 88",
+      "url": "https://www.baublebar.com/products/jill-semi-precious-beaded-necklace-labradorite",
+      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/181960_SS_01_SQ.jpg?v=1796246345",
+      "listedOrder": 1,
+      "sourcePublishedAt": "2026-12-04T14:39:04.000Z",
+      "firstSeenAt": "2026-12-05T08:03:03.892Z",
+      "lastSeenAt": "2026-12-05T08:03:03.892Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "baublebar-new-arrivals:10408140341332",
+      "productId": "10408140341332",
+      "storeId": "baublebar-new-arrivals",
+      "brand": "BaubleBar",
+      "storeName": "BaubleBar New Arrivals",
+      "platform": "品牌官网",
+      "title": "Brandy Semi-Precious Pendant Cord Necklace - Tiger's Eye",
+      "price": 44,
+      "currency": "USD",
+      "priceLabel": "US$ 44",
+      "url": "https://www.baublebar.com/products/brandy-semi-precious-pendant-cord-necklace-tigers-eye",
+      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/180456_SS_01_SQ.jpg?v=1796245918",
+      "listedOrder": 2,
+      "sourcePublishedAt": "2026-12-04T14:39:03.000Z",
+      "firstSeenAt": "2026-12-05T08:03:03.893Z",
+      "lastSeenAt": "2026-12-05T08:03:03.893Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "hefang-new-in:10554738245890",
+      "productId": "10554738245890",
+      "storeId": "hefang-new-in",
+      "brand": "HEFANG",
+      "storeName": "HEFANG New Products",
+      "platform": "品牌官网",
+      "title": "Bamboo Trio Ring",
+      "price": 180.8,
+      "currency": "USD",
+      "priceLabel": "US$ 180.8",
+      "url": "https://www.hefangjewelry.com/products/bamboo-trio-ring",
+      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/1_4a8b7785-f5ea-44f2-bd84-d8cb27348ab7.jpg?v=1796348735",
+      "listedOrder": 1,
+      "sourcePublishedAt": "2026-12-04T06:34:53.000Z",
+      "firstSeenAt": "2026-12-05T08:03:04.080Z",
+      "lastSeenAt": "2026-12-05T08:03:04.080Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "hefang-new-in:10554723696898",
+      "productId": "10554723696898",
+      "storeId": "hefang-new-in",
+      "brand": "HEFANG",
+      "storeName": "HEFANG New Products",
+      "platform": "品牌官网",
+      "title": "Bamboo Bangle",
+      "price": 327.7,
+      "currency": "USD",
+      "priceLabel": "US$ 327.7",
+      "url": "https://www.hefangjewelry.com/products/bamboo-bangle",
+      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/1_a81e9907-fda8-4beb-be50-c12a96ba4ea3.jpg?v=1796348786",
+      "listedOrder": 2,
+      "sourcePublishedAt": "2026-12-04T06:34:52.000Z",
+      "firstSeenAt": "2026-12-05T08:03:04.081Z",
+      "lastSeenAt": "2026-12-05T08:03:04.081Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "hefang-new-in:10554711834882",
+      "productId": "10554711834882",
+      "storeId": "hefang-new-in",
+      "brand": "HEFANG",
+      "storeName": "HEFANG New Products",
+      "platform": "品牌官网",
+      "title": "Bamboo Choker Necklace",
+      "price": 666.7,
+      "currency": "USD",
+      "priceLabel": "US$ 666.7",
+      "url": "https://www.hefangjewelry.com/products/bamboo-choker-necklace",
+      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/1_6ccc0774-d6f1-4603-b17a-9e54dc22ad10.jpg?v=1796349848",
+      "listedOrder": 3,
+      "sourcePublishedAt": "2026-12-04T06:34:51.000Z",
+      "firstSeenAt": "2026-12-05T08:03:04.081Z",
+      "lastSeenAt": "2026-12-05T08:03:04.081Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "hefang-new-in:10554696204546",
+      "productId": "10554696204546",
+      "storeId": "hefang-new-in",
+      "brand": "HEFANG",
+      "storeName": "HEFANG New Products",
+      "platform": "品牌官网",
+      "title": "Fortune Coin Ring",
+      "price": 180.8,
+      "currency": "USD",
+      "priceLabel": "US$ 180.8",
+      "url": "https://www.hefangjewelry.com/products/fortune-coin-ring",
+      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/1_5ffa1e98-3cfd-40fb-a5a6-d9ed2bdcf737.jpg?v=1796348888",
+      "listedOrder": 4,
+      "sourcePublishedAt": "2026-12-04T06:34:50.000Z",
+      "firstSeenAt": "2026-12-05T08:03:04.081Z",
+      "lastSeenAt": "2026-12-05T08:03:04.081Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "hefang-new-in:10554687553794",
+      "productId": "10554687553794",
+      "storeId": "hefang-new-in",
+      "brand": "HEFANG",
+      "storeName": "HEFANG New Products",
+      "platform": "品牌官网",
+      "title": "Fortune Coin Layered Necklace",
+      "price": 192.1,
+      "currency": "USD",
+      "priceLabel": "US$ 192.1",
+      "url": "https://www.hefangjewelry.com/products/fortune-coin-layered-necklace",
+      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/1_fdc1f63b-7991-44fe-a5a4-2006817d01db.jpg?v=1796348935",
+      "listedOrder": 5,
+      "sourcePublishedAt": "2026-12-04T06:34:49.000Z",
+      "firstSeenAt": "2026-12-05T08:03:04.081Z",
+      "lastSeenAt": "2026-12-05T08:03:04.081Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "hefang-new-in:10554668351746",
+      "productId": "10554668351746",
+      "storeId": "hefang-new-in",
+      "brand": "HEFANG",
+      "storeName": "HEFANG New Products",
+      "platform": "品牌官网",
+      "title": "Mini Sugar Cube Red Cord Bracelet",
+      "price": 135.6,
+      "currency": "USD",
+      "priceLabel": "US$ 135.6",
+      "url": "https://www.hefangjewelry.com/products/mini-sugar-cube-red-cord-bracelet",
+      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/1_b3048522-a81c-4809-bba1-35701657a6b1.jpg?v=1796348974",
+      "listedOrder": 6,
+      "sourcePublishedAt": "2026-12-04T06:34:48.000Z",
+      "firstSeenAt": "2026-12-05T08:03:04.081Z",
+      "lastSeenAt": "2026-12-05T08:03:04.081Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "hefang-new-in:10554654621954",
+      "productId": "10554654621954",
+      "storeId": "hefang-new-in",
+      "brand": "HEFANG",
+      "storeName": "HEFANG New Products",
+      "platform": "品牌官网",
+      "title": "Togetherness Red Cord Bracelet",
+      "price": 135.6,
+      "currency": "USD",
+      "priceLabel": "US$ 135.6",
+      "url": "https://www.hefangjewelry.com/products/togetherness-red-cord-bracelet",
+      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/1_4446772e-90b4-46da-be5d-072301528c90.jpg?v=1796349003",
+      "listedOrder": 7,
+      "sourcePublishedAt": "2026-12-04T06:34:47.000Z",
+      "firstSeenAt": "2026-12-05T08:03:04.081Z",
+      "lastSeenAt": "2026-12-05T08:03:04.081Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "hefang-new-in:10554640826626",
+      "productId": "10554640826626",
+      "storeId": "hefang-new-in",
+      "brand": "HEFANG",
+      "storeName": "HEFANG New Products",
+      "platform": "品牌官网",
+      "title": "Ruyi Red Cord Bracelet",
+      "price": 135.6,
+      "currency": "USD",
+      "priceLabel": "US$ 135.6",
+      "url": "https://www.hefangjewelry.com/products/ruyi-red-cord-bracelet",
+      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/1_a81a4c1e-f5de-4763-ad83-82c7763e8771.jpg?v=1796349033",
+      "listedOrder": 8,
+      "sourcePublishedAt": "2026-12-04T06:34:46.000Z",
+      "firstSeenAt": "2026-12-05T08:03:04.081Z",
+      "lastSeenAt": "2026-12-05T08:03:04.081Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "lukfook-new-products:L19A0030DZ",
+      "productId": "L19A0030DZ",
+      "storeId": "lukfook-new-products",
+      "brand": "六福珠宝",
+      "storeName": "六福珠宝新品",
+      "platform": "品牌官网",
+      "title": "【4日上新】六福珠宝下午茶黄金转运珠鎏彩甜品蛋糕路路通女款L19A0030DZ",
+      "price": 1260,
+      "currency": "CNY",
+      "priceLabel": "¥ 1,260",
+      "url": "https://www.lukfookeshop.com.cn/lfg-category/lulutong/L19A0030DZ",
+      "image": "https://www.lukfookeshop.com.cn/group1/M00/06/F3/wKgAWGsSjRmAIfgKAARgVw8oVpo031.jpg",
+      "listedOrder": 1,
+      "sourcePublishedAt": "2026-12-04T04:13:46.000Z",
+      "firstSeenAt": "2026-12-05T08:03:04.857Z",
+      "lastSeenAt": "2026-12-05T08:03:04.857Z",
       "isNew": true,
       "official": true
     },
@@ -559,7 +799,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-12-03T09:30:01.000Z",
       "firstSeenAt": "2026-12-04T01:13:38.520Z",
-      "lastSeenAt": "2026-12-04T01:13:38.520Z",
+      "lastSeenAt": "2026-12-05T08:03:03.858Z",
       "isNew": true,
       "official": true
     },
@@ -571,75 +811,55 @@
       "storeName": "六福珠宝新品",
       "platform": "品牌官网",
       "title": "【3日上新】六福珠宝福禄金羊黄金摆件生肖羊足金计价D4125",
-      "price": 7984,
+      "price": 8225,
       "currency": "CNY",
-      "priceLabel": "¥ 7,984",
+      "priceLabel": "¥ 8,225",
       "url": "https://www.lukfookeshop.com.cn/lfg-category/figurine/D4125",
       "image": "https://www.lukfookeshop.com.cn/group1/M00/06/F1/wKgAWGsRKvaAHyL2AAjowjmsUxQ450.jpg",
-      "listedOrder": 1,
+      "listedOrder": 2,
       "sourcePublishedAt": "2026-12-03T08:40:22.000Z",
       "firstSeenAt": "2026-12-04T01:13:39.714Z",
-      "lastSeenAt": "2026-12-04T01:13:39.714Z",
+      "lastSeenAt": "2026-12-05T08:03:04.857Z",
       "isNew": true,
       "official": true
     },
     {
-      "id": "baublebar-new-arrivals:10474436886612",
-      "productId": "10474436886612",
+      "id": "baublebar-new-arrivals:10474436952148",
+      "productId": "10474436952148",
       "storeId": "baublebar-new-arrivals",
       "brand": "BaubleBar",
       "storeName": "BaubleBar New Arrivals",
       "platform": "品牌官网",
-      "title": "Jasmine Semi-Precious Beaded Necklace - Tiger’s Eye",
-      "price": 78,
-      "currency": "USD",
-      "priceLabel": "US$ 78",
-      "url": "https://www.baublebar.com/products/jasmine-semi-precious-beaded-necklace-tigers-eye",
-      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/176856_SS_01_SQ.jpg?v=1795808476",
-      "listedOrder": 1,
-      "sourcePublishedAt": "2026-12-02T17:20:41.000Z",
-      "firstSeenAt": "2026-12-02T21:43:27.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.546Z",
-      "isNew": true,
-      "official": true
-    },
-    {
-      "id": "baublebar-new-arrivals:10387913179220",
-      "productId": "10387913179220",
-      "storeId": "baublebar-new-arrivals",
-      "brand": "BaubleBar",
-      "storeName": "BaubleBar New Arrivals",
-      "platform": "品牌官网",
-      "title": "Roxie Semi-Precious Beaded Tassel Earrings - Tiger's Eye",
-      "price": 48,
-      "currency": "USD",
-      "priceLabel": "US$ 48",
-      "url": "https://www.baublebar.com/products/roxie-semi-precious-beaded-tassel-earrings-tigers-eye",
-      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/177474_SS_01_SQ.jpg?v=1795468661",
-      "listedOrder": 2,
-      "sourcePublishedAt": "2026-12-02T17:20:27.000Z",
-      "firstSeenAt": "2026-12-02T21:43:27.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.546Z",
-      "isNew": true,
-      "official": true
-    },
-    {
-      "id": "baublebar-new-arrivals:10387912982612",
-      "productId": "10387912982612",
-      "storeId": "baublebar-new-arrivals",
-      "brand": "BaubleBar",
-      "storeName": "BaubleBar New Arrivals",
-      "platform": "品牌官网",
-      "title": "Horseshoe Charm Necklace",
+      "title": "Josie Semi-Precious Necklace - Tiger's Eye/Clear",
       "price": 58,
       "currency": "USD",
       "priceLabel": "US$ 58",
-      "url": "https://www.baublebar.com/products/horseshoe-charm-necklace",
-      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/177858_SS_01_SQ.jpg?v=1795468275",
+      "url": "https://www.baublebar.com/products/josie-semi-precious-necklace-tigers-eye",
+      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/177868_SS_01_SQ_1.jpg?v=1795808022",
       "listedOrder": 3,
-      "sourcePublishedAt": "2026-12-02T17:20:25.000Z",
-      "firstSeenAt": "2026-12-02T21:43:27.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.546Z",
+      "sourcePublishedAt": "2026-12-02T17:20:41.000Z",
+      "firstSeenAt": "2026-12-05T08:03:03.893Z",
+      "lastSeenAt": "2026-12-05T08:03:03.893Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "baublebar-new-arrivals:10425869893716",
+      "productId": "10425869893716",
+      "storeId": "baublebar-new-arrivals",
+      "brand": "BaubleBar",
+      "storeName": "BaubleBar New Arrivals",
+      "platform": "品牌官网",
+      "title": "Cluster Charm Necklace Gift Set - Lucky Charm Necklace",
+      "price": 98,
+      "currency": "USD",
+      "priceLabel": "US$ 98",
+      "url": "https://www.baublebar.com/products/the-gift-set-lucky-charm-necklace",
+      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/180486_SS_01_SQ_1.jpg?v=1796249571",
+      "listedOrder": 4,
+      "sourcePublishedAt": "2026-12-02T17:20:39.000Z",
+      "firstSeenAt": "2026-12-05T08:03:03.893Z",
+      "lastSeenAt": "2026-12-05T08:03:03.893Z",
       "isNew": true,
       "official": true
     },
@@ -659,7 +879,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-12-02T14:24:53.000Z",
       "firstSeenAt": "2026-12-02T21:43:26.903Z",
-      "lastSeenAt": "2026-12-04T01:13:38.407Z",
+      "lastSeenAt": "2026-12-05T08:03:03.784Z",
       "isNew": true,
       "official": true
     },
@@ -679,7 +899,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-12-02T14:24:51.000Z",
       "firstSeenAt": "2026-11-23T07:53:23.748Z",
-      "lastSeenAt": "2026-12-04T01:13:38.407Z",
+      "lastSeenAt": "2026-12-05T08:03:03.784Z",
       "isNew": false,
       "official": true
     },
@@ -699,7 +919,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-12-02T14:24:50.000Z",
       "firstSeenAt": "2026-11-20T07:29:34.791Z",
-      "lastSeenAt": "2026-12-04T01:13:38.407Z",
+      "lastSeenAt": "2026-12-05T08:03:03.785Z",
       "isNew": false,
       "official": true
     },
@@ -719,7 +939,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-12-02T14:24:48.000Z",
       "firstSeenAt": "2026-11-20T07:29:34.791Z",
-      "lastSeenAt": "2026-12-04T01:13:38.407Z",
+      "lastSeenAt": "2026-12-05T08:03:03.785Z",
       "isNew": false,
       "official": true
     },
@@ -739,7 +959,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-12-02T07:57:05.000Z",
       "firstSeenAt": "2026-12-02T21:43:26.582Z",
-      "lastSeenAt": "2026-12-04T01:13:38.035Z",
+      "lastSeenAt": "2026-12-05T08:03:03.431Z",
       "isNew": true,
       "official": true
     },
@@ -759,7 +979,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-12-02T06:59:13.000Z",
       "firstSeenAt": "2026-12-02T21:43:26.582Z",
-      "lastSeenAt": "2026-12-04T01:13:38.035Z",
+      "lastSeenAt": "2026-12-05T08:03:03.432Z",
       "isNew": true,
       "official": true
     },
@@ -779,7 +999,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-12-02T06:28:45.000Z",
       "firstSeenAt": "2026-12-02T21:43:26.582Z",
-      "lastSeenAt": "2026-12-04T01:13:38.035Z",
+      "lastSeenAt": "2026-12-05T08:03:03.432Z",
       "isNew": true,
       "official": true
     },
@@ -799,7 +1019,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-12-02T06:05:17.000Z",
       "firstSeenAt": "2026-12-02T21:43:26.582Z",
-      "lastSeenAt": "2026-12-04T01:13:38.035Z",
+      "lastSeenAt": "2026-12-05T08:03:03.432Z",
       "isNew": true,
       "official": true
     },
@@ -816,10 +1036,10 @@
       "priceLabel": "¥ 663",
       "url": "https://www.lukfookeshop.com.cn/lfg-category/charm/L19P0030DS",
       "image": "https://www.lukfookeshop.com.cn/group1/M00/06/F0/wKgAWGsPs3OAAdyIAA0ztHzqfdU606.jpg",
-      "listedOrder": 2,
+      "listedOrder": 3,
       "sourcePublishedAt": "2026-12-02T05:57:45.000Z",
       "firstSeenAt": "2026-12-02T21:43:28.430Z",
-      "lastSeenAt": "2026-12-04T01:13:39.714Z",
+      "lastSeenAt": "2026-12-05T08:03:04.857Z",
       "isNew": true,
       "official": true
     },
@@ -839,7 +1059,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-12-02T05:51:38.000Z",
       "firstSeenAt": "2026-12-02T21:43:26.582Z",
-      "lastSeenAt": "2026-12-04T01:13:38.035Z",
+      "lastSeenAt": "2026-12-05T08:03:03.432Z",
       "isNew": true,
       "official": true
     },
@@ -856,10 +1076,10 @@
       "priceLabel": "¥ 1,268",
       "url": "https://www.lukfookeshop.com.cn/lfg-category/charm/L19G0027DZ",
       "image": "https://www.lukfookeshop.com.cn/group1/M00/06/F0/wKgAWGsPsYWAIo9JAA5uKB7WyPA995.jpg",
-      "listedOrder": 3,
+      "listedOrder": 4,
       "sourcePublishedAt": "2026-12-02T05:49:58.000Z",
       "firstSeenAt": "2026-12-02T21:43:28.430Z",
-      "lastSeenAt": "2026-12-04T01:13:39.714Z",
+      "lastSeenAt": "2026-12-05T08:03:04.857Z",
       "isNew": true,
       "official": true
     },
@@ -871,15 +1091,35 @@
       "storeName": "六福珠宝新品",
       "platform": "品牌官网",
       "title": "【3日上新】六福珠宝光迹黄金戒指实心款足金女款计价B01G0039DS",
-      "price": 3414,
+      "price": 3533,
       "currency": "CNY",
-      "priceLabel": "¥ 3,414",
+      "priceLabel": "¥ 3,533",
       "url": "https://www.lukfookeshop.com.cn/lfg-category/ring/B01G0039DS",
       "image": "https://www.lukfookeshop.com.cn/group1/M00/06/F0/wKgAWGsPmBGACssrAA3bxA9JJys413.jpg",
-      "listedOrder": 4,
+      "listedOrder": 5,
       "sourcePublishedAt": "2026-12-02T04:01:21.000Z",
       "firstSeenAt": "2026-12-02T21:43:28.430Z",
-      "lastSeenAt": "2026-12-04T01:13:39.714Z",
+      "lastSeenAt": "2026-12-05T08:03:04.857Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "lukfook-new-products:042037ba",
+      "productId": "042037ba",
+      "storeId": "lukfook-new-products",
+      "brand": "六福珠宝",
+      "storeName": "六福珠宝新品",
+      "platform": "品牌官网",
+      "title": "【4日上新】六福珠宝光影金织光星河黄金手链双层金珠足金女款计价042037ba",
+      "price": 8146,
+      "currency": "CNY",
+      "priceLabel": "¥ 8,146",
+      "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/042037ba",
+      "image": "https://www.lukfookeshop.com.cn/group1/M00/06/F0/wKgAWGsPkwuAOpSvAAqWFUX872s781.jpg",
+      "listedOrder": 6,
+      "sourcePublishedAt": "2026-12-02T03:42:06.000Z",
+      "firstSeenAt": "2026-12-05T08:03:04.857Z",
+      "lastSeenAt": "2026-12-05T08:03:04.857Z",
       "isNew": true,
       "official": true
     },
@@ -891,15 +1131,15 @@
       "storeName": "六福珠宝新品",
       "platform": "品牌官网",
       "title": "【2日上新】六福珠宝福满传家洋洋得意黄金项链足金墩墩羊吊坠计价F63G0143DS",
-      "price": 11611,
+      "price": 11958,
       "currency": "CNY",
-      "priceLabel": "¥ 11,611",
+      "priceLabel": "¥ 11,958",
       "url": "https://www.lukfookeshop.com.cn/lfg-category/necklace/F63G0143DS",
       "image": "https://www.lukfookeshop.com.cn/group1/M00/06/EF/wKgAWGsPhiaAKf-6AA9z4Qxove4890.jpg",
-      "listedOrder": 5,
+      "listedOrder": 7,
       "sourcePublishedAt": "2026-12-02T02:44:55.000Z",
       "firstSeenAt": "2026-12-02T21:43:28.430Z",
-      "lastSeenAt": "2026-12-04T01:13:39.714Z",
+      "lastSeenAt": "2026-12-05T08:03:04.857Z",
       "isNew": true,
       "official": true
     },
@@ -911,96 +1151,16 @@
       "storeName": "六福珠宝新品",
       "platform": "品牌官网",
       "title": "【2日上新】六福珠宝福满传家洋洋得意黄金项链足金墩墩羊吊坠计价F63G0142DS",
-      "price": 11658,
+      "price": 12007,
       "currency": "CNY",
-      "priceLabel": "¥ 11,658",
+      "priceLabel": "¥ 12,007",
       "url": "https://www.lukfookeshop.com.cn/lfg-category/necklace/F63G0142DS",
       "image": "https://www.lukfookeshop.com.cn/group1/M00/06/EF/wKgAWGsPgq2AKZn8AA-_299UcN4140.jpg",
-      "listedOrder": 6,
+      "listedOrder": 8,
       "sourcePublishedAt": "2026-12-02T02:30:06.000Z",
       "firstSeenAt": "2026-12-02T21:43:28.430Z",
-      "lastSeenAt": "2026-12-04T01:13:39.714Z",
+      "lastSeenAt": "2026-12-05T08:03:04.857Z",
       "isNew": true,
-      "official": true
-    },
-    {
-      "id": "swarovski-new-in:5699568",
-      "productId": "5699568",
-      "storeId": "swarovski-new-in",
-      "brand": "Swarovski",
-      "storeName": "Swarovski 新品上市",
-      "platform": "品牌官网",
-      "title": "Eternity 单石戒指, 总重 3 克拉培育钻石, 圆形, 18K 金（白色)",
-      "price": 49000,
-      "currency": "CNY",
-      "priceLabel": "49,000 元",
-      "url": "https://www.swarovski.com.cn/zh-CN/p-M5699572/Eternity-%E5%8D%95%E7%9F%B3%E6%88%92%E6%8C%87-%E6%80%BB%E9%87%8D-3-%E5%85%8B%E6%8B%89%E5%9F%B9%E8%82%B2%E9%92%BB%E7%9F%B3-%E5%9C%86%E5%BD%A2-18K-%E9%87%91-%E7%99%BD%E8%89%B2-?variantID=5699568",
-      "image": "https://asset.swarovski.com/images/$size_1200/t_swa103/b_rgb:ffffff%2Cc_scale%2Cdpr_1.0%2Cf_auto%2Cw_360/5699568_png/eternity-%E5%8D%95%E7%9F%B3%E6%88%92%E6%8C%87--%E6%80%BB%E9%87%8D-3-%E5%85%8B%E6%8B%89%E5%9F%B9%E8%82%B2%E9%92%BB%E7%9F%B3--%E5%9C%86%E5%BD%A2--18k-%E9%87%91%EF%BC%88%E7%99%BD%E8%89%B2%29-swarovski-5699568.png",
-      "listedOrder": 1,
-      "sourcePublishedAt": null,
-      "firstSeenAt": "2026-12-01T16:16:09.324Z",
-      "lastSeenAt": "2026-12-04T01:13:39.113Z",
-      "isNew": true,
-      "official": true
-    },
-    {
-      "id": "lukfook-new-products:L37G0002DS",
-      "productId": "L37G0002DS",
-      "storeId": "lukfook-new-products",
-      "brand": "六福珠宝",
-      "storeName": "六福珠宝新品",
-      "platform": "品牌官网",
-      "title": "【新品预售】六福珠宝梅开五福黄金手链足金弯管手串鎏彩女款计价L37G0002DS",
-      "price": 7525,
-      "currency": "CNY",
-      "priceLabel": "¥ 7,525",
-      "url": "https://www.lukfookeshop.com.cn/lfg-category/bracelet/L37G0002DS",
-      "image": "https://www.lukfookeshop.com.cn/group1/M00/06/EF/wKgAWGsOjCSARlw8AA7lW9lrKc4441.jpg",
-      "listedOrder": 7,
-      "sourcePublishedAt": "2026-12-01T08:58:12.000Z",
-      "firstSeenAt": "2026-12-02T21:43:28.430Z",
-      "lastSeenAt": "2026-12-04T01:13:39.714Z",
-      "isNew": true,
-      "official": true
-    },
-    {
-      "id": "lukfook-new-products:043737GA-20",
-      "productId": "043737GA-20",
-      "storeId": "lukfook-new-products",
-      "brand": "六福珠宝",
-      "storeName": "六福珠宝新品",
-      "platform": "品牌官网",
-      "title": "【新品预售】六福珠宝百羊聚福黄金添富金条羊年生肖足金计价043737GA-20【不支持退货】",
-      "price": 18960,
-      "currency": "CNY",
-      "priceLabel": "¥ 18,960",
-      "url": "https://www.lukfookeshop.com.cn/lfg-category/bullion/043737GA-20",
-      "image": "https://www.lukfookeshop.com.cn/group1/M00/06/EF/wKgAWGsOis6AFb6kAA0Q_UclAEM266.jpg",
-      "listedOrder": 8,
-      "sourcePublishedAt": "2026-12-01T08:51:53.000Z",
-      "firstSeenAt": "2026-12-02T21:43:28.430Z",
-      "lastSeenAt": "2026-12-04T01:13:39.714Z",
-      "isNew": true,
-      "official": true
-    },
-    {
-      "id": "hefang-new-in:10517375746306",
-      "productId": "10517375746306",
-      "storeId": "hefang-new-in",
-      "brand": "HEFANG",
-      "storeName": "HEFANG New Products",
-      "platform": "品牌官网",
-      "title": "Red Velvet Bow Earrings",
-      "price": 271.2,
-      "currency": "USD",
-      "priceLabel": "US$ 271.2",
-      "url": "https://www.hefangjewelry.com/products/red-velvet-bow-earrings",
-      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/1_155ba582-04e1-406a-952d-9a66cba65dd3.jpg?v=1795747613",
-      "listedOrder": 1,
-      "sourcePublishedAt": "2026-11-27T02:47:24.000Z",
-      "firstSeenAt": "2026-11-27T08:48:03.701Z",
-      "lastSeenAt": "2026-12-04T01:13:38.594Z",
-      "isNew": false,
       "official": true
     },
     {
@@ -1019,7 +1179,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-11-25T09:01:19.000Z",
       "firstSeenAt": "2026-11-26T08:36:29.276Z",
-      "lastSeenAt": "2026-12-04T01:13:38.035Z",
+      "lastSeenAt": "2026-12-05T08:03:03.432Z",
       "isNew": false,
       "official": true
     },
@@ -1039,7 +1199,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-11-24T08:06:16.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.610Z",
-      "lastSeenAt": "2026-12-04T01:13:38.520Z",
+      "lastSeenAt": "2026-12-05T08:03:03.858Z",
       "isNew": false,
       "official": true
     },
@@ -1059,7 +1219,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-11-24T08:06:16.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.610Z",
-      "lastSeenAt": "2026-12-04T01:13:38.520Z",
+      "lastSeenAt": "2026-12-05T08:03:03.859Z",
       "isNew": false,
       "official": true
     },
@@ -1079,7 +1239,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-11-24T08:06:15.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.610Z",
-      "lastSeenAt": "2026-12-04T01:13:38.520Z",
+      "lastSeenAt": "2026-12-05T08:03:03.859Z",
       "isNew": false,
       "official": true
     },
@@ -1099,7 +1259,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-11-24T08:06:14.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.610Z",
-      "lastSeenAt": "2026-12-04T01:13:38.520Z",
+      "lastSeenAt": "2026-12-05T08:03:03.859Z",
       "isNew": false,
       "official": true
     },
@@ -1119,7 +1279,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-11-24T08:06:14.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.610Z",
-      "lastSeenAt": "2026-12-04T01:13:38.520Z",
+      "lastSeenAt": "2026-12-05T08:03:03.859Z",
       "isNew": false,
       "official": true
     },
@@ -1139,7 +1299,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-11-24T08:06:13.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.611Z",
-      "lastSeenAt": "2026-12-04T01:13:38.520Z",
+      "lastSeenAt": "2026-12-05T08:03:03.859Z",
       "isNew": false,
       "official": true
     },
@@ -1159,7 +1319,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-11-24T08:06:12.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.611Z",
-      "lastSeenAt": "2026-12-04T01:13:38.520Z",
+      "lastSeenAt": "2026-12-05T08:03:03.859Z",
       "isNew": false,
       "official": true
     },
@@ -1179,28 +1339,28 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-11-23T05:48:28.000Z",
       "firstSeenAt": "2026-11-20T07:29:34.791Z",
-      "lastSeenAt": "2026-12-04T01:13:38.407Z",
+      "lastSeenAt": "2026-12-05T08:03:03.785Z",
       "isNew": false,
       "official": true
     },
     {
-      "id": "hefang-new-in:10495489048834",
-      "productId": "10495489048834",
-      "storeId": "hefang-new-in",
-      "brand": "HEFANG",
-      "storeName": "HEFANG New Products",
+      "id": "baublebar-new-arrivals:10407830061140",
+      "productId": "10407830061140",
+      "storeId": "baublebar-new-arrivals",
+      "brand": "BaubleBar",
+      "storeName": "BaubleBar New Arrivals",
       "platform": "品牌官网",
-      "title": "2026 Christmas Ornament Gift Set",
-      "price": 175.15,
+      "title": "Fine Line Custom iPhone Case - Burgundy/Burgundy",
+      "price": 75,
       "currency": "USD",
-      "priceLabel": "US$ 175.15",
-      "url": "https://www.hefangjewelry.com/products/2026-christmas-ornament-gift-set",
-      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/800-_1_763994e9-bb70-4478-83ad-f76fd6ec2b3b.jpg?v=1795164091",
-      "listedOrder": 2,
-      "sourcePublishedAt": "2026-11-19T07:30:43.000Z",
-      "firstSeenAt": "2026-11-19T07:39:03.223Z",
-      "lastSeenAt": "2026-12-04T01:13:38.594Z",
-      "isNew": false,
+      "priceLabel": "US$ 75",
+      "url": "https://www.baublebar.com/products/fine-line-custom-iphone-case-burgundy-burgundy",
+      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/182690-182709_SS_01_SQ.jpg?v=1794845051",
+      "listedOrder": 5,
+      "sourcePublishedAt": "2026-11-16T16:12:38.000Z",
+      "firstSeenAt": "2026-12-05T08:03:03.893Z",
+      "lastSeenAt": "2026-12-05T08:03:03.893Z",
+      "isNew": true,
       "official": true
     },
     {
@@ -1216,10 +1376,10 @@
       "priceLabel": "US$ 48",
       "url": "https://www.baublebar.com/products/tillie-reversible-initial-necklace",
       "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/176535-176560_SS_A_Front_SQ.jpg?v=1794837050",
-      "listedOrder": 4,
+      "listedOrder": 6,
       "sourcePublishedAt": "2026-11-16T14:49:52.000Z",
       "firstSeenAt": "2026-12-02T21:43:27.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.546Z",
+      "lastSeenAt": "2026-12-05T08:03:03.893Z",
       "isNew": true,
       "official": true
     },
@@ -1259,28 +1419,8 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-11-10T08:12:35.000Z",
       "firstSeenAt": "2026-11-11T06:45:52.090Z",
-      "lastSeenAt": "2026-12-04T01:13:38.035Z",
+      "lastSeenAt": "2026-12-05T08:03:03.432Z",
       "isNew": false,
-      "official": true
-    },
-    {
-      "id": "baublebar-new-arrivals:10351375155284",
-      "productId": "10351375155284",
-      "storeId": "baublebar-new-arrivals",
-      "brand": "BaubleBar",
-      "storeName": "BaubleBar New Arrivals",
-      "platform": "品牌官网",
-      "title": "Jadyn Semi-Precious Beaded Cord Necklace - Olive",
-      "price": 48,
-      "currency": "USD",
-      "priceLabel": "US$ 48",
-      "url": "https://www.baublebar.com/products/jadyn-semi-precious-beaded-cord-necklace-olive",
-      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/177348_SS_01_SQ.jpg?v=1793832234",
-      "listedOrder": 5,
-      "sourcePublishedAt": "2026-11-09T14:29:59.000Z",
-      "firstSeenAt": "2026-12-02T21:43:27.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.546Z",
-      "isNew": true,
       "official": true
     },
     {
@@ -1299,7 +1439,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-11-07T07:21:59.000Z",
       "firstSeenAt": "2026-11-08T06:18:37.739Z",
-      "lastSeenAt": "2026-12-04T01:13:38.035Z",
+      "lastSeenAt": "2026-12-05T08:03:03.432Z",
       "isNew": false,
       "official": true
     },
@@ -1459,7 +1599,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-11-04T14:36:04.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.898Z",
-      "lastSeenAt": "2026-12-04T01:13:38.479Z",
+      "lastSeenAt": "2026-12-05T08:03:03.880Z",
       "isNew": false,
       "official": true
     },
@@ -1479,7 +1619,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-11-04T14:28:49.000Z",
       "firstSeenAt": "2026-11-05T07:00:15.025Z",
-      "lastSeenAt": "2026-12-04T01:13:38.480Z",
+      "lastSeenAt": "2026-12-05T08:03:03.880Z",
       "isNew": false,
       "official": true
     },
@@ -1499,7 +1639,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-11-04T14:28:37.000Z",
       "firstSeenAt": "2026-11-19T07:39:03.188Z",
-      "lastSeenAt": "2026-12-04T01:13:38.480Z",
+      "lastSeenAt": "2026-12-05T08:03:03.880Z",
       "isNew": false,
       "official": true
     },
@@ -1519,7 +1659,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-11-04T14:28:29.000Z",
       "firstSeenAt": "2026-11-05T07:00:15.025Z",
-      "lastSeenAt": "2026-12-04T01:13:38.480Z",
+      "lastSeenAt": "2026-12-05T08:03:03.880Z",
       "isNew": false,
       "official": true
     },
@@ -1539,7 +1679,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-11-04T14:28:14.000Z",
       "firstSeenAt": "2026-11-05T07:00:15.025Z",
-      "lastSeenAt": "2026-12-04T01:13:38.480Z",
+      "lastSeenAt": "2026-12-05T08:03:03.880Z",
       "isNew": false,
       "official": true
     },
@@ -1559,7 +1699,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-11-04T14:27:34.000Z",
       "firstSeenAt": "2026-11-19T07:39:03.188Z",
-      "lastSeenAt": "2026-12-04T01:13:38.480Z",
+      "lastSeenAt": "2026-12-05T08:03:03.880Z",
       "isNew": false,
       "official": true
     },
@@ -1579,7 +1719,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-11-04T08:50:02.000Z",
       "firstSeenAt": "2026-11-05T07:00:14.985Z",
-      "lastSeenAt": "2026-12-04T01:13:38.407Z",
+      "lastSeenAt": "2026-12-05T08:03:03.785Z",
       "isNew": false,
       "official": true
     },
@@ -1599,7 +1739,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-11-04T08:50:00.000Z",
       "firstSeenAt": "2026-11-05T07:00:14.985Z",
-      "lastSeenAt": "2026-12-04T01:13:38.407Z",
+      "lastSeenAt": "2026-12-05T08:03:03.785Z",
       "isNew": false,
       "official": true
     },
@@ -1619,147 +1759,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-11-04T08:49:58.000Z",
       "firstSeenAt": "2026-11-05T07:00:14.985Z",
-      "lastSeenAt": "2026-12-04T01:13:38.407Z",
-      "isNew": false,
-      "official": true
-    },
-    {
-      "id": "baublebar-new-arrivals:10345804136532",
-      "productId": "10345804136532",
-      "storeId": "baublebar-new-arrivals",
-      "brand": "BaubleBar",
-      "storeName": "BaubleBar New Arrivals",
-      "platform": "品牌官网",
-      "title": "Ava Birthstone Flower Necklace - Crystal",
-      "price": 48,
-      "currency": "USD",
-      "priceLabel": "US$ 48",
-      "url": "https://www.baublebar.com/products/ava-birthstone-flower-necklace-crystal",
-      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/176497-176508_SS_Crystal_SQ.jpg?v=1793644463",
-      "listedOrder": 6,
-      "sourcePublishedAt": "2026-11-03T14:21:30.000Z",
-      "firstSeenAt": "2026-11-27T08:48:03.654Z",
-      "lastSeenAt": "2026-12-04T01:13:38.546Z",
-      "isNew": false,
-      "official": true
-    },
-    {
-      "id": "hefang-new-in:10444931760386",
-      "productId": "10444931760386",
-      "storeId": "hefang-new-in",
-      "brand": "HEFANG",
-      "storeName": "HEFANG New Products",
-      "platform": "品牌官网",
-      "title": "The Duck Brooch Set",
-      "price": 824.9,
-      "currency": "USD",
-      "priceLabel": "US$ 824.9",
-      "url": "https://www.hefangjewelry.com/products/the-duck-brooch-set",
-      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/750_1_20e82082-a698-4136-9598-7bf07e381eca.jpg?v=1789104148",
-      "listedOrder": 3,
-      "sourcePublishedAt": "2026-10-30T07:11:31.000Z",
-      "firstSeenAt": "2026-10-30T06:01:04.058Z",
-      "lastSeenAt": "2026-12-04T01:13:38.594Z",
-      "isNew": false,
-      "official": true
-    },
-    {
-      "id": "hefang-new-in:10423567384834",
-      "productId": "10423567384834",
-      "storeId": "hefang-new-in",
-      "brand": "HEFANG",
-      "storeName": "HEFANG New Products",
-      "platform": "品牌官网",
-      "title": "Everyday Sparkle Set",
-      "price": 406.8,
-      "currency": "USD",
-      "priceLabel": "US$ 406.8",
-      "url": "https://www.hefangjewelry.com/products/everyday-sparkle-set",
-      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/686c50e74c593d6f52358d2437b932a8.jpg?v=1792482862",
-      "listedOrder": 4,
-      "sourcePublishedAt": "2026-10-30T07:11:30.000Z",
-      "firstSeenAt": "2026-10-31T05:56:35.635Z",
-      "lastSeenAt": "2026-12-04T01:13:38.594Z",
-      "isNew": false,
-      "official": true
-    },
-    {
-      "id": "hefang-new-in:10423565418754",
-      "productId": "10423565418754",
-      "storeId": "hefang-new-in",
-      "brand": "HEFANG",
-      "storeName": "HEFANG New Products",
-      "platform": "品牌官网",
-      "title": "Golden Bun Ring Set",
-      "price": 372.9,
-      "currency": "USD",
-      "priceLabel": "US$ 372.9",
-      "url": "https://www.hefangjewelry.com/products/golden-bun-ring-set",
-      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/d7fab449e5a1d17e8d60517b1e100f42.jpg?v=1792482615",
-      "listedOrder": 5,
-      "sourcePublishedAt": "2026-10-30T07:11:29.000Z",
-      "firstSeenAt": "2026-10-31T05:56:35.636Z",
-      "lastSeenAt": "2026-12-04T01:13:38.594Z",
-      "isNew": false,
-      "official": true
-    },
-    {
-      "id": "hefang-new-in:10423564370178",
-      "productId": "10423564370178",
-      "storeId": "hefang-new-in",
-      "brand": "HEFANG",
-      "storeName": "HEFANG New Products",
-      "platform": "品牌官网",
-      "title": "Golden Bun Necklace Set",
-      "price": 463.3,
-      "currency": "USD",
-      "priceLabel": "US$ 463.3",
-      "url": "https://www.hefangjewelry.com/products/golden-bun-necklace-set",
-      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/58f560e87ff9cdfb13eed2b1018b6021.jpg?v=1792482308",
-      "listedOrder": 6,
-      "sourcePublishedAt": "2026-10-30T07:11:28.000Z",
-      "firstSeenAt": "2026-10-31T05:56:35.636Z",
-      "lastSeenAt": "2026-12-04T01:13:38.594Z",
-      "isNew": false,
-      "official": true
-    },
-    {
-      "id": "hefang-new-in:10423561093378",
-      "productId": "10423561093378",
-      "storeId": "hefang-new-in",
-      "brand": "HEFANG",
-      "storeName": "HEFANG New Products",
-      "platform": "品牌官网",
-      "title": "Belt Chain Layered Set",
-      "price": 276.85,
-      "currency": "USD",
-      "priceLabel": "US$ 276.85",
-      "url": "https://www.hefangjewelry.com/products/belt-chain-layered-set",
-      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/d357d7b694ba5a939c39c7a27b302fb8.jpg?v=1792481545",
-      "listedOrder": 7,
-      "sourcePublishedAt": "2026-10-30T07:11:28.000Z",
-      "firstSeenAt": "2026-10-31T05:56:35.636Z",
-      "lastSeenAt": "2026-12-04T01:13:38.594Z",
-      "isNew": false,
-      "official": true
-    },
-    {
-      "id": "hefang-new-in:10423554736386",
-      "productId": "10423554736386",
-      "storeId": "hefang-new-in",
-      "brand": "HEFANG",
-      "storeName": "HEFANG New Products",
-      "platform": "品牌官网",
-      "title": "Spaghetti Set",
-      "price": 638.45,
-      "currency": "USD",
-      "priceLabel": "US$ 638.45",
-      "url": "https://www.hefangjewelry.com/products/spaghetti-set",
-      "image": "https://cdn.shopify.com/s/files/1/0704/0909/3378/files/8f077bc758ed60e3466b166518391013_a14e6181-a6be-4a47-a89d-93cff95335d0.jpg?v=1792481184",
-      "listedOrder": 8,
-      "sourcePublishedAt": "2026-10-30T07:11:27.000Z",
-      "firstSeenAt": "2026-10-31T05:56:35.636Z",
-      "lastSeenAt": "2026-12-04T01:13:38.594Z",
+      "lastSeenAt": "2026-12-05T08:03:03.785Z",
       "isNew": false,
       "official": true
     },
@@ -1779,7 +1779,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-10-29T10:35:11.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.899Z",
-      "lastSeenAt": "2026-12-04T01:13:38.480Z",
+      "lastSeenAt": "2026-12-05T08:03:03.880Z",
       "isNew": false,
       "official": true
     },
@@ -1799,7 +1799,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-10-20T13:08:23.000Z",
       "firstSeenAt": "2026-10-21T05:00:46.630Z",
-      "lastSeenAt": "2026-12-04T01:13:38.482Z",
+      "lastSeenAt": "2026-12-05T08:03:03.838Z",
       "isNew": false,
       "official": true
     },
@@ -1811,36 +1811,16 @@
       "storeName": "PDPAOLA New In",
       "platform": "品牌官网",
       "title": "Look personalized new in 1",
-      "price": 72,
+      "price": 73,
       "currency": "HKD",
-      "priceLabel": "HK$ 72",
+      "priceLabel": "HK$ 73",
       "url": "https://www.pdpaola.com/products/look-personalized-new-in-1",
       "image": "https://cdn.shopify.com/s/files/1/0739/2637/7767/files/1792423517952-2026-10-05-pdepaola-personalization-capaign-anto-0102_2704cfd4-9f1c-4e03-9eca-d0536a931280.jpg?v=1792483904",
       "listedOrder": 2,
       "sourcePublishedAt": "2026-10-20T10:06:22.000Z",
       "firstSeenAt": "2026-10-21T05:00:46.630Z",
-      "lastSeenAt": "2026-12-04T01:13:38.482Z",
+      "lastSeenAt": "2026-12-05T08:03:03.838Z",
       "isNew": false,
-      "official": true
-    },
-    {
-      "id": "baublebar-new-arrivals:10317290799188",
-      "productId": "10317290799188",
-      "storeId": "baublebar-new-arrivals",
-      "brand": "BaubleBar",
-      "storeName": "BaubleBar New Arrivals",
-      "platform": "品牌官网",
-      "title": "Amaris Semi-Precious Beaded Necklace - 18mm/Tiger's Eye",
-      "price": 68,
-      "currency": "USD",
-      "priceLabel": "US$ 68",
-      "url": "https://www.baublebar.com/products/amaris-semi-precious-beaded-necklace-18mm-tigers-eye",
-      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/176841_SS_01_SQ.jpg?v=1790807180",
-      "listedOrder": 7,
-      "sourcePublishedAt": "2026-10-08T13:57:17.000Z",
-      "firstSeenAt": "2026-12-02T21:43:27.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.546Z",
-      "isNew": true,
       "official": true
     },
     {
@@ -1859,8 +1839,28 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-09-18T08:46:38.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.899Z",
-      "lastSeenAt": "2026-12-04T01:13:38.480Z",
+      "lastSeenAt": "2026-12-05T08:03:03.880Z",
       "isNew": false,
+      "official": true
+    },
+    {
+      "id": "baublebar-new-arrivals:10273505574996",
+      "productId": "10273505574996",
+      "storeId": "baublebar-new-arrivals",
+      "brand": "BaubleBar",
+      "storeName": "BaubleBar New Arrivals",
+      "platform": "品牌官网",
+      "title": "Gold Pisa Drop Earrings",
+      "price": 38,
+      "currency": "USD",
+      "priceLabel": "US$ 38",
+      "url": "https://www.baublebar.com/products/gold-pisa-drop-earrings",
+      "image": "https://cdn.shopify.com/s/files/1/0267/5746/4148/files/137316_SS_01_SQ.jpg?v=1789070873",
+      "listedOrder": 7,
+      "sourcePublishedAt": "2026-09-14T13:22:37.000Z",
+      "firstSeenAt": "2026-12-05T08:03:03.893Z",
+      "lastSeenAt": "2026-12-05T08:03:03.893Z",
+      "isNew": true,
       "official": true
     },
     {
@@ -1879,7 +1879,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-09-01T06:46:07.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.960Z",
-      "lastSeenAt": "2026-12-04T01:13:38.482Z",
+      "lastSeenAt": "2026-12-05T08:03:03.838Z",
       "isNew": false,
       "official": true
     },
@@ -2059,7 +2059,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.239Z",
+      "lastSeenAt": "2026-12-05T08:03:03.658Z",
       "isNew": false,
       "official": true
     },
@@ -2079,7 +2079,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.239Z",
+      "lastSeenAt": "2026-12-05T08:03:03.658Z",
       "isNew": false,
       "official": true
     },
@@ -2099,7 +2099,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.239Z",
+      "lastSeenAt": "2026-12-05T08:03:03.658Z",
       "isNew": false,
       "official": true
     },
@@ -2119,7 +2119,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.239Z",
+      "lastSeenAt": "2026-12-05T08:03:03.658Z",
       "isNew": false,
       "official": true
     },
@@ -2139,7 +2139,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.239Z",
+      "lastSeenAt": "2026-12-05T08:03:03.658Z",
       "isNew": false,
       "official": true
     },
@@ -2159,7 +2159,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.239Z",
+      "lastSeenAt": "2026-12-05T08:03:03.658Z",
       "isNew": false,
       "official": true
     },
@@ -2179,7 +2179,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.239Z",
+      "lastSeenAt": "2026-12-05T08:03:03.658Z",
       "isNew": false,
       "official": true
     },
@@ -2199,7 +2199,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.182Z",
-      "lastSeenAt": "2026-12-04T01:13:38.239Z",
+      "lastSeenAt": "2026-12-05T08:03:03.658Z",
       "isNew": false,
       "official": true
     },
@@ -2219,7 +2219,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-06-19T18:10:09.000Z",
       "firstSeenAt": "2026-10-21T05:00:46.630Z",
-      "lastSeenAt": "2026-12-04T01:13:38.482Z",
+      "lastSeenAt": "2026-12-05T08:03:03.838Z",
       "isNew": false,
       "official": true
     },
@@ -2239,7 +2239,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-05-27T05:45:51.000Z",
       "firstSeenAt": "2026-07-30T03:37:40.514Z",
-      "lastSeenAt": "2026-12-04T01:13:38.414Z",
+      "lastSeenAt": "2026-12-05T08:03:03.736Z",
       "isNew": false,
       "official": true
     },
@@ -2259,7 +2259,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-05-27T05:45:51.000Z",
       "firstSeenAt": "2026-07-30T03:37:40.514Z",
-      "lastSeenAt": "2026-12-04T01:13:38.414Z",
+      "lastSeenAt": "2026-12-05T08:03:03.736Z",
       "isNew": false,
       "official": true
     },
@@ -2279,7 +2279,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-05-27T05:45:46.000Z",
       "firstSeenAt": "2026-07-30T03:37:40.514Z",
-      "lastSeenAt": "2026-12-04T01:13:38.414Z",
+      "lastSeenAt": "2026-12-05T08:03:03.736Z",
       "isNew": false,
       "official": true
     },
@@ -2299,7 +2299,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-05-27T05:45:44.000Z",
       "firstSeenAt": "2026-09-01T05:20:11.140Z",
-      "lastSeenAt": "2026-12-04T01:13:38.414Z",
+      "lastSeenAt": "2026-12-05T08:03:03.736Z",
       "isNew": false,
       "official": true
     },
@@ -2319,7 +2319,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-05-27T05:45:38.000Z",
       "firstSeenAt": "2026-09-01T05:20:11.140Z",
-      "lastSeenAt": "2026-12-04T01:13:38.414Z",
+      "lastSeenAt": "2026-12-05T08:03:03.736Z",
       "isNew": false,
       "official": true
     },
@@ -2339,7 +2339,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-05-27T05:45:36.000Z",
       "firstSeenAt": "2026-11-12T07:24:54.096Z",
-      "lastSeenAt": "2026-12-04T01:13:38.414Z",
+      "lastSeenAt": "2026-12-05T08:03:03.736Z",
       "isNew": false,
       "official": true
     },
@@ -2359,7 +2359,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-05-27T05:45:35.000Z",
       "firstSeenAt": "2026-07-30T03:37:40.515Z",
-      "lastSeenAt": "2026-12-04T01:13:38.414Z",
+      "lastSeenAt": "2026-12-05T08:03:03.736Z",
       "isNew": false,
       "official": true
     },
@@ -2379,7 +2379,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-05-27T05:45:33.000Z",
       "firstSeenAt": "2026-07-30T03:37:40.515Z",
-      "lastSeenAt": "2026-12-04T01:13:38.414Z",
+      "lastSeenAt": "2026-12-05T08:03:03.736Z",
       "isNew": false,
       "official": true
     },
@@ -2399,7 +2399,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-05-12T22:05:14.000Z",
       "firstSeenAt": "2026-12-02T21:43:27.183Z",
-      "lastSeenAt": "2026-12-04T01:13:38.546Z",
+      "lastSeenAt": "2026-12-05T08:03:03.893Z",
       "isNew": true,
       "official": true
     },
@@ -2419,7 +2419,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-04-23T08:41:22.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.961Z",
-      "lastSeenAt": "2026-12-04T01:13:38.482Z",
+      "lastSeenAt": "2026-12-05T08:03:03.838Z",
       "isNew": false,
       "official": true
     },
@@ -2439,7 +2439,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-04-09T11:28:03.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.961Z",
-      "lastSeenAt": "2026-12-04T01:13:38.482Z",
+      "lastSeenAt": "2026-12-05T08:03:03.838Z",
       "isNew": false,
       "official": true
     },
@@ -2459,7 +2459,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2025-10-15T06:35:57.000Z",
       "firstSeenAt": "2026-10-21T05:00:46.631Z",
-      "lastSeenAt": "2026-12-04T01:13:38.482Z",
+      "lastSeenAt": "2026-12-05T08:03:03.838Z",
       "isNew": false,
       "official": true
     },
@@ -2479,15 +2479,15 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2025-04-01T06:29:01.000Z",
       "firstSeenAt": "2026-10-21T05:00:46.631Z",
-      "lastSeenAt": "2026-12-04T01:13:38.482Z",
+      "lastSeenAt": "2026-12-05T08:03:03.838Z",
       "isNew": false,
       "official": true
     }
   ],
   "productCollection": {
-    "checkedAt": "2026-12-04T01:13:39.714Z",
+    "checkedAt": "2026-12-05T08:03:05.477Z",
     "totalItems": 104,
-    "newItems": 30,
+    "newItems": 39,
     "successfulStores": 11,
     "failedStores": 2,
     "stores": [
@@ -2661,9 +2661,9 @@
     }
   ],
   "summary": {
-    "totalItems": 36,
+    "totalItems": 35,
     "opportunityIndex": 95,
-    "riskIndex": 81,
+    "riskIndex": 75,
     "highPriority": 17
   },
   "errors": [
@@ -2680,14 +2680,14 @@
   ],
   "signals": [
     {
-      "id": "47ff4d2c5152",
-      "title": "12月3日潮宏基涨5.39%，海富通消费优选混合A基金重仓该股",
-      "summary": "12月3日潮宏基涨5.39%，海富通消费优选混合A基金重仓该股 &nbsp;&nbsp; 同花顺",
+      "id": "040bdb7a1f89",
+      "title": "股票行情快报：潮宏基（002345）12月4日主力资金净卖出121.93万元_主力研究",
+      "summary": "股票行情快报：潮宏基（002345）12月4日主力资金净卖出121.93万元_主力研究 &nbsp;&nbsp; 证券之星",
       "source": "潮宏基动态",
       "sourceId": "chj-company",
       "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1naEZnUnJWRUUxdU42Y09Ld25SNnFQUU9aUUlUY2ZVNlkxNzRkWk4zdUNsdEFzMnJXS1ktcjZ4blRVS3U3S3JsUnEtaGtITjZ6Z1ZaSWpiaVJ0WVRmaUE?oc=5",
-      "publishedAt": "2026-12-03T15:26:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85R3ZxcVFJbXJfMURDZmxlZE9TQTR2al81ZzM4RGtzeFBTMFFtS1lDaUxzcUlPZjJPUlFOOVBOazR0V3NCdERTSWpWTVBJa2xkZjhERWZncmNTSWltSmVCN29B?oc=5",
+      "publishedAt": "2026-12-04T14:55:55.000Z",
       "weight": 1.5,
       "category": "战略机会",
       "priority": "高",
@@ -2697,6 +2697,25 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
+      "id": "e8c489fe1d95",
+      "title": "老凤祥 官方更新入口",
+      "summary": "老凤祥",
+      "source": "老凤祥官网",
+      "sourceId": "laofengxiang",
+      "group": "competitor",
+      "url": "https://www.laofengxiang.com/",
+      "publishedAt": "2026-12-05T08:03:03.163Z",
+      "weight": 1.25,
+      "official": true,
+      "focus": "老字号黄金心智、产品与活动、公告声明",
+      "category": "竞品观察",
+      "priority": "中",
+      "score": 60,
+      "impact": "可用于判断竞品在产品、渠道、品牌表达和年轻化上的动作，避免同质化竞争。",
+      "action": "纳入竞品周报，拆解其新品、渠道、传播和价格带动作。",
+      "confidence": "竞品官方网站，需人工复核页面更新"
+    },
+    {
       "id": "8869007c1ef6",
       "title": "Swarovski 官方更新入口",
       "summary": "Swarovski Official | Jewelry, Watches and Crystal Decorations",
@@ -2704,7 +2723,7 @@
       "sourceId": "swarovski",
       "group": "competitor",
       "url": "https://www.swarovski.com/",
-      "publishedAt": "2026-12-04T01:13:37.595Z",
+      "publishedAt": "2026-12-05T08:03:01.613Z",
       "weight": 1.25,
       "official": true,
       "focus": "国际轻奢、视觉符号、礼赠与零售体验",
@@ -2723,7 +2742,7 @@
       "sourceId": "ctf",
       "group": "competitor",
       "url": "https://www.ctf.com.cn/zh-hans/about/index.html",
-      "publishedAt": "2026-12-04T01:13:37.170Z",
+      "publishedAt": "2026-12-05T08:03:01.356Z",
       "weight": 1.25,
       "official": true,
       "focus": "产品、门店网络、财务表现、品牌年轻化",
@@ -2735,33 +2754,14 @@
       "confidence": "竞品官方网站，需人工复核页面更新"
     },
     {
-      "id": "e8c489fe1d95",
-      "title": "老凤祥 官方更新入口",
-      "summary": "老凤祥",
-      "source": "老凤祥官网",
-      "sourceId": "laofengxiang",
-      "group": "competitor",
-      "url": "https://www.laofengxiang.com/",
-      "publishedAt": "2026-12-04T01:13:36.997Z",
-      "weight": 1.25,
-      "official": true,
-      "focus": "老字号黄金心智、产品与活动、公告声明",
-      "category": "竞品观察",
-      "priority": "中",
-      "score": 60,
-      "impact": "可用于判断竞品在产品、渠道、品牌表达和年轻化上的动作，避免同质化竞争。",
-      "action": "纳入竞品周报，拆解其新品、渠道、传播和价格带动作。",
-      "confidence": "竞品官方网站，需人工复核页面更新"
-    },
-    {
       "id": "1380acc048d1",
       "title": "Pandora 官方更新入口",
-      "summary": "Act I is a limited-edition freshwater pearl collection, co-created with renowned British stylist Harry Lambert. / The carbon footprint of Pandora’s lab-grown diamonds is around 90% lower than mined alternatives.",
+      "summary": "Act I is a limited-edition freshwater pearl collection, co-created with renowned British stylist Harry Lambert. / The carbon footprint of Pandora’s lab-grown diamonds is around 90% lower than mined alternatives. / 2026 Pandora Investor Relations Media Relations Sustainability Careers About Pandora",
       "source": "Pandora官网",
       "sourceId": "pandora",
       "group": "competitor",
       "url": "https://www.pandoragroup.com/media/press-releases",
-      "publishedAt": "2026-12-04T01:13:36.771Z",
+      "publishedAt": "2026-12-05T08:03:01.218Z",
       "weight": 1.25,
       "official": true,
       "focus": "串饰、培育钻石、全球新品、可持续",
@@ -2780,7 +2780,7 @@
       "sourceId": "chow-tai-seng",
       "group": "competitor",
       "url": "https://www.chowtaiseng.com/",
-      "publishedAt": "2026-12-04T01:13:36.622Z",
+      "publishedAt": "2026-12-05T08:03:00.808Z",
       "weight": 1.25,
       "official": true,
       "focus": "东方美学产品、门店规模、品牌合作",
@@ -2792,14 +2792,31 @@
       "confidence": "竞品官方网站，需人工复核页面更新"
     },
     {
-      "id": "6986ec5172dc",
-      "title": "潮宏基（002345）11月30日主力资金净卖出765.38万元_主力研究",
-      "summary": "潮宏基（002345）11月30日主力资金净卖出765.38万元_主力研究 &nbsp;&nbsp; 证券之星",
+      "id": "53c73346d9bb",
+      "title": "潮宏基目标价涨幅超90% 542家上市公司获推荐｜券商评级观察",
+      "summary": "潮宏基目标价涨幅超90% 542家上市公司获推荐｜券商评级观察 &nbsp;&nbsp; 新浪财经",
       "source": "潮宏基动态",
       "sourceId": "chj-company",
       "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeHBMTUtQbGpJbXl1NVNsV19xSWQ4T0lxcnQyWHE2Z1ctMjY1VDdtam1wTTVqZnVlcVhId3ExSjEyVHRyZVdGMENfZDdSTmVnV011UTdtYzRKaXBjUTRCVg?oc=5",
-      "publishedAt": "2026-11-30T07:29:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOeVdDTXRhMUpZdGZFeFN3ZGd6QWV4UlVlSkRmMjd3bHlVaXNxZnhBRXhpTFRpY2EzVnRtZGVMdHRiUm9LNEd1RzFuMURIakMyRUdvbHlQLUVpQUxuaHNpWE9ZWHpwUFlaMXQ0eDVzMlZ0bThJRlcxQ3JGSHV2NDMxNjY5U0QwbG9YeXIzMU1KQ3RZNk9udmFPUGtpZkZKVlFyRmd3SzZBVkZsREFaaWx4MVg1WkgtTVFhSWtLRDRoTk9ud0FsYy1ZWkVySDNtdWxYNExUeEYwSkxrNXFYVFhMUnhsWmkxWm9KTU1KQmN3OVBZUnJwOGNILTNGUFEtNWxwWUhsdXF3azVtNi15Q1ZHemR3X1hmaHR3TlduUGhGTlZxTEdvQWFsclIzS1o?oc=5",
+      "publishedAt": "2026-12-02T03:09:12.000Z",
+      "weight": 1.5,
+      "category": "资本市场",
+      "priority": "高",
+      "score": 59,
+      "impact": "可服务港股 IPO 叙事、投资者沟通和公司增长质量表达。",
+      "action": "整理为资本市场观察，评估对港股 IPO 叙事和投资者问答的影响。",
+      "confidence": "公开网络情报，需人工复核"
+    },
+    {
+      "id": "87aab4e3464d",
+      "title": "12月3日潮宏基涨5.39%，海富通消费优选混合A基金重仓该股",
+      "summary": "12月3日潮宏基涨5.39%，海富通消费优选混合A基金重仓该股 &nbsp;&nbsp; 同花顺财经",
+      "source": "潮宏基动态",
+      "sourceId": "chj-company",
+      "group": "company",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1naEZnUnJWRUUxdU42Y09Ld25SNnFQUU9aUUlUY2ZVNlkxNzRkWk4zdUNsdEFzMnJXS1ktcjZ4blRVS3U3S3JsUnEtaGtITjZ6Z1ZaSWpiaVJ0WVRmaUE?oc=5",
+      "publishedAt": "2026-12-03T15:26:41.000Z",
       "weight": 1.5,
       "category": "战略机会",
       "priority": "高",
@@ -2809,14 +2826,14 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "673ee0c275ce",
-      "title": "潮宏基：预计2025年净利润翻倍 珠宝业务增长显著|财报解读",
-      "summary": "潮宏基：预计2025年净利润翻倍 珠宝业务增长显著|财报解读 &nbsp;&nbsp; 财联社",
+      "id": "ab0ab9a42d9b",
+      "title": "潮宏基：2026年第二次临时股东会决议公告",
+      "summary": "潮宏基：2026年第二次临时股东会决议公告 &nbsp;&nbsp; 富途牛牛",
       "source": "潮宏基动态",
       "sourceId": "chj-company",
       "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EbFMxY3JCVnpSR3oyQ3A4ZmY4cFZKc2Y4N2ItT2Z2TU9hZ05vcmNVUHA1R1EzR3NLRWJ2Sm9YdlZhWk9ZTy1Gcg?oc=5",
-      "publishedAt": "2026-01-12T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3JCeXE1U09QcEFfa2xxbnBHaE9FZmFQemtVbjdQRktYR0ZoWlcxSlZ5alJiQi1CVkxiVFM0TV84OGhmdThCd3hPUkVTaVFEa1IxMVFON2ZhUGdHSzB6Rno0aVZTX0JUS2JSaEwxM2pEdFlQZzNwR25pamc2RE9yUzBoUGpULVllN3BUOE9paTNPZjlMYmRBRUJBdzBKYUl2ellkT3F0V1N0OGtfZDFJZlNuUi1UV1NI?oc=5",
+      "publishedAt": "2026-12-03T12:55:15.000Z",
       "weight": 1.5,
       "category": "战略机会",
       "priority": "高",
@@ -2826,20 +2843,37 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "091092731b92",
-      "title": "金价回落带动黄金饰品消费升温，业内提示避免盲目追涨杀跌",
-      "summary": "金价回落带动黄金饰品消费升温，业内提示避免盲目追涨杀跌 &nbsp;&nbsp; 上观新闻",
-      "source": "金价与黄金消费",
-      "sourceId": "gold-price",
-      "group": "macro",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2V29na3VoLVo3TllWemZpa0haYXJFMUQzT1hDUDZkcDUyWkdDanhVRVluN2dTRlpPcnZrX3NudWh4UHY2Skk3ZFdOYzFjUF9kTm51a0htQ2hQZw?oc=5",
-      "publishedAt": "2026-12-02T08:07:00.000Z",
-      "weight": 1.3,
-      "category": "经营风险",
+      "id": "2d3ead15cdeb",
+      "title": "潮宏基涨5.39%，国金证券一个月前给出“买入”评级",
+      "summary": "潮宏基涨5.39%，国金证券一个月前给出“买入”评级 &nbsp;&nbsp; Sohu",
+      "source": "潮宏基动态",
+      "sourceId": "chj-company",
+      "group": "company",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1QVhyZ25IUzVIX0lRNmlsMzFMTXMyeUdXaWVlbzFSVC1OcENIYkJCVFBqazZlZWhtYUxyMXhSb1hzUmh1M2ZWdVp4b19hZ3BIVVE?oc=5",
+      "publishedAt": "2026-12-03T08:48:04.000Z",
+      "weight": 1.5,
+      "category": "战略机会",
       "priority": "高",
-      "score": 52,
-      "impact": "可能影响金价周期下的消费意愿、库存周转、加盟质量或经营现金流，需要前置跟踪。",
-      "action": "加入风险看板，补充内部经营指标后形成董事长周度预警。",
+      "score": 53,
+      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
+      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
+      "confidence": "公开网络情报，需人工复核"
+    },
+    {
+      "id": "e8f935af286d",
+      "title": "潮宏基：12月1日组织现场参观活动，广发证券、东方财富证券参与",
+      "summary": "潮宏基：12月1日组织现场参观活动，广发证券、东方财富证券参与 &nbsp;&nbsp; 凤凰网",
+      "source": "潮宏基动态",
+      "sourceId": "chj-company",
+      "group": "company",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pLVNzLW1sTklMV2RLRUMxZzRjMkVmM1Q0RTFaclRGVU52Ynh5N0Q0b1hRdGwtZnhXZHVId2xqR1R2V3FZZ1loZEFwVHg?oc=5",
+      "publishedAt": "2026-12-02T09:26:40.000Z",
+      "weight": 1.5,
+      "category": "战略机会",
+      "priority": "高",
+      "score": 53,
+      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
+      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
       "confidence": "公开网络情报，需人工复核"
     },
     {
@@ -2860,37 +2894,37 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "e47f26f8f232",
-      "title": "金价下跌超三成岁末买金热从深圳水贝烧到武汉- 湖北日报新闻客户端",
-      "summary": "金价下跌超三成岁末买金热从深圳水贝烧到武汉- 湖北日报新闻客户端 &nbsp;&nbsp; 湖北日报传媒集团",
-      "source": "金价与黄金消费",
-      "sourceId": "gold-price",
-      "group": "macro",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWV05fTV9NNFdOU2cxX0ZWOFVSOV84UW1zU3NFODNnZ3NIUHhoUXd6UkV5VVdNMkhKMGpXaGFQRlZuWk04TWw0M3NqRWlzYTM1Z005a2p0V3E?oc=5",
-      "publishedAt": "2026-11-27T06:24:02.000Z",
-      "weight": 1.3,
-      "category": "经营风险",
+      "id": "5a7264622f0b",
+      "title": "颠覆预想！《给阿嬷的情书》东南亚票房出炉，新加坡超过马来西亚拔得头筹",
+      "summary": "颠覆预想！《给阿嬷的情书》东南亚票房出炉，新加坡超过马来西亚拔得头筹 &nbsp;&nbsp; Sohu",
+      "source": "东南亚珠宝与黄金市场",
+      "sourceId": "sea-expansion",
+      "group": "overseas",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tVFBtSS1GYzNtVzlTODl2UGV2U2xzRkZOR0JaNjNZckxyRFNudldLQzZTMGVEeUpvMlN1Rnc5eWZnbl9EZnVUYXNPY3RMaWZwVDJDMnNn?oc=5",
+      "publishedAt": "2026-06-23T07:00:00.000Z",
+      "weight": 1.2,
+      "category": "出海机会",
       "priority": "高",
-      "score": 52,
-      "impact": "可能影响金价周期下的消费意愿、库存周转、加盟质量或经营现金流，需要前置跟踪。",
-      "action": "加入风险看板，补充内部经营指标后形成董事长周度预警。",
+      "score": 42,
+      "impact": "有助于判断海外市场的客群、产品、价格带和内容表达是否具备复制价值。",
+      "action": "沉淀国家市场假设卡，并标注需要业务部门验证的数据。",
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "0b105e6f7bb5",
-      "title": "三十而立，熠熠生辉 | 潮宏基华东首家非遗工艺馆登录IFC",
-      "summary": "三十而立，熠熠生辉 | 潮宏基华东首家非遗工艺馆登录IFC &nbsp;&nbsp; 中国日报网",
-      "source": "潮宏基动态",
-      "sourceId": "chj-company",
-      "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qSEN4Tm9KX0xGWXZNOTRPMjFEZTVZa0ZFdFhubWNRUzRuUjk0dFhqSDdOREtoZ3BtNmJYTFMwMDNMdzlzM0lHeTRFWEI2N05YUGRCY1Q0MEtTWW1hb0psem84dFYxV0IxaU1VYUswV1VjNEpxOWQ0TU9hbmE?oc=5",
-      "publishedAt": "2026-05-19T07:00:00.000Z",
-      "weight": 1.5,
-      "category": "战略机会",
+      "id": "bd77c990a0b6",
+      "title": "黄金价格回落消费热度升温 西安线下门店迎来选购热潮",
+      "summary": "黄金价格回落消费热度升温 西安线下门店迎来选购热潮 &nbsp;&nbsp; 华商网",
+      "source": "金价与黄金消费",
+      "sourceId": "gold-price",
+      "group": "macro",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBd1p5bV9nWlJtOUpUT0VMWEZmU1NlNmtYc21lMmg4dWpjRk8zYnN5eHdKNWJUa3pwSGppNWRYWF96R2REcmxJNFlWaE5HbWE3cGRST19Qa2xHejI2SzU0?oc=5",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "weight": 1.3,
+      "category": "经营风险",
       "priority": "高",
-      "score": 41,
-      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
-      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
+      "score": 40,
+      "impact": "可能影响金价周期下的消费意愿、库存周转、加盟质量或经营现金流，需要前置跟踪。",
+      "action": "加入风险看板，补充内部经营指标后形成董事长周度预警。",
       "confidence": "公开网络情报，需人工复核"
     },
     {
@@ -2902,6 +2936,23 @@
       "group": "macro",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUdUUVZKSHFpaGUtdkRfWDdWVDFqVDRKcG8yeHZseFkwTVhOWnBWSTBsZWZpOENBa3dZM2dleEF0bi1VbkswNDZVbkhTbHMydk85N3FEajlsazlzb0dNUjFucnBDaE4wUlZJMDFkcm4zV1hPNzRJdHViRnZ0TldTMEhPdFJ5SFc1bHdLRTBBUWFuSHM5?oc=5",
       "publishedAt": "2026-10-23T07:00:00.000Z",
+      "weight": 1.3,
+      "category": "经营风险",
+      "priority": "高",
+      "score": 40,
+      "impact": "可能影响金价周期下的消费意愿、库存周转、加盟质量或经营现金流，需要前置跟踪。",
+      "action": "加入风险看板，补充内部经营指标后形成董事长周度预警。",
+      "confidence": "公开网络情报，需人工复核"
+    },
+    {
+      "id": "cce6128665d2",
+      "title": "金价震荡行业洗牌！君佩新店 + 新品双突破，引领高端黄金消费新周期",
+      "summary": "金价震荡行业洗牌！君佩新店 + 新品双突破，引领高端黄金消费新周期 &nbsp;&nbsp; 中华网",
+      "source": "金价与黄金消费",
+      "sourceId": "gold-price",
+      "group": "macro",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TTnQxdWQ5THA3b2NBS0pEb0owSlA1SENWVmFiMmFiMElKN2pBMzNNMmo5ekpEOEJDZnhsUXJLZkpTQmQ1b21teDV2VlVvMXpFQjhzUVk0QjJoYS1PMlBjdG5WdkhReDBLMVlxdQ?oc=5",
+      "publishedAt": "2026-08-19T07:00:00.000Z",
       "weight": 1.3,
       "category": "经营风险",
       "priority": "高",
@@ -2928,6 +2979,23 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
+      "id": "00671ab5c6bc",
+      "title": "开设新加坡首店 老铺黄金出海要分几步走",
+      "summary": "开设新加坡首店 老铺黄金出海要分几步走 &nbsp;&nbsp; 新华网",
+      "source": "东南亚珠宝与黄金市场",
+      "sourceId": "sea-expansion",
+      "group": "overseas",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGpJZFZyV3BzbVRfeExNSmhKOXlGNnlJTEFudWFxRGpOVTA5QUxMbEF6QktoblZGelJHZlVJMDNoRnI5VFQ5UzV2Y0hwNG85TzdhZ25YN1JISDFZQ3BZLUlBMmNZc0tFOVh6V0czbGxxRU81T2FNOEczeEplTmcxQw?oc=5",
+      "publishedAt": "2025-02-25T08:00:00.000Z",
+      "weight": 1.2,
+      "category": "出海机会",
+      "priority": "高",
+      "score": 36,
+      "impact": "有助于判断海外市场的客群、产品、价格带和内容表达是否具备复制价值。",
+      "action": "沉淀国家市场假设卡，并标注需要业务部门验证的数据。",
+      "confidence": "公开网络情报，需人工复核"
+    },
+    {
       "id": "d89e11aed9eb",
       "title": "潮宏基披露股东减持进展 东冠集团持股比例降至6.54%",
       "summary": "潮宏基披露股东减持进展 东冠集团持股比例降至6.54% &nbsp;&nbsp; 东方财富",
@@ -2936,57 +3004,6 @@
       "group": "company",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xd20zLWRncTlwU0VFX2FEWFAzNTl2dmc1U0RZNWo2NkRCTmVIQzFSODFVMElyUDE4cmhDOVdrcmRwazJmUEZ3OTRMaTVXanVETkxWOWEyVktZZml4RkZqbXIzS1g?oc=5",
       "publishedAt": "2026-11-05T08:00:00.000Z",
-      "weight": 1.5,
-      "category": "战略机会",
-      "priority": "高",
-      "score": 35,
-      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
-      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
-      "confidence": "公开网络情报，需人工复核"
-    },
-    {
-      "id": "8eed7b960ac8",
-      "title": "三千馆藏之上，潮宏基如何打造黄金的“佩戴时代”",
-      "summary": "三千馆藏之上，潮宏基如何打造黄金的“佩戴时代” &nbsp;&nbsp; 华丽志",
-      "source": "潮宏基动态",
-      "sourceId": "chj-company",
-      "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5FTy14Rm9UcVVCd3pMSXJGU3Y2TXVfSlRGTFpsaEZjSjRsSTlCNGZZZlp4eExKcmJoOFJQOWZQcTE?oc=5",
-      "publishedAt": "2026-07-08T07:00:00.000Z",
-      "weight": 1.5,
-      "category": "战略机会",
-      "priority": "高",
-      "score": 35,
-      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
-      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
-      "confidence": "公开网络情报，需人工复核"
-    },
-    {
-      "id": "24dc1a0e8eba",
-      "title": "潮汕父子的百亿金店，潮宏基难掩高存货焦虑",
-      "summary": "潮汕父子的百亿金店，潮宏基难掩高存货焦虑 &nbsp;&nbsp; 21财经",
-      "source": "潮宏基动态",
-      "sourceId": "chj-company",
-      "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUt5OVU2b2wzWVRITVZhbV9qbnNqQU1ma0w0d3Y0VWNlcGpsZU9WMjJFelEzM2J2Q2pGcnFNN21YWEE4RGxkc0E1Tng0bk5yZjZ5QlgxM1JzVjJvMnRsNjRaMUxqZlNzLWI1cEVXWDRkT29iTm1uVE5DbW96ZVNqSDIwTkxWZTkzc0Z2ZjZTMA?oc=5",
-      "publishedAt": "2026-04-28T07:00:00.000Z",
-      "weight": 1.5,
-      "category": "战略机会",
-      "priority": "高",
-      "score": 35,
-      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
-      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
-      "confidence": "公开网络情报，需人工复核"
-    },
-    {
-      "id": "fe2bad548ab3",
-      "title": "潮宏基二次递表港交所，副总经理蔡中华薪酬702万元是董事长两倍",
-      "summary": "潮宏基二次递表港交所，副总经理蔡中华薪酬702万元是董事长两倍 &nbsp;&nbsp; 凤凰网财经",
-      "source": "潮宏基动态",
-      "sourceId": "chj-company",
-      "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zUlBrd3pabHlDTThOankxRWlyc0Z3S01zOUJBMWVnNnJQbXVBMHowRWNGN1BVclUybTF1b24wT2hlVDJ3c3Q3S3BZM1RhT0xY?oc=5",
-      "publishedAt": "2026-04-04T07:00:00.000Z",
       "weight": 1.5,
       "category": "战略机会",
       "priority": "高",
@@ -3030,14 +3047,14 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "d85345e1cbda",
-      "title": "金价一路上涨 带火了萧山这家珠宝城 网友称它是“杭州版水贝”",
-      "summary": "金价一路上涨 带火了萧山这家珠宝城 网友称它是“杭州版水贝” &nbsp;&nbsp; 杭州政协",
+      "id": "9446b0d47e67",
+      "title": "金价上涨催生黄金消费“坑”：纯度造假频发，官方处罚记录曝光",
+      "summary": "金价上涨催生黄金消费“坑”：纯度造假频发，官方处罚记录曝光 &nbsp;&nbsp; 搜狐网",
       "source": "金价与黄金消费",
       "sourceId": "gold-price",
       "group": "macro",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82UUhET2JTSU1pYmNHakF4S25xaTNyM2k2WXRiRXdmZWVCelZVdGhfaWstbTNER085a1VlUlJsQm1sd0FZc3pVSTczQll0UWZOeXlKVFpoajRNVDE0c3BqZ3I1S1VJY3kxQ1JOYUZvdGlSX2FBcWc?oc=5",
-      "publishedAt": "2026-03-16T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83VUNSdDJEbFhEdE04NjFzY2VsTi1RZ0JHRlVNUDRYVmlsUl9Xb3pOS1RTdDBCN2lweEJ3ZnJNVWNzbHdxMU5QOHcycEFXQk9QNkJKcw?oc=5",
+      "publishedAt": "2026-03-10T07:00:00.000Z",
       "weight": 1.3,
       "category": "经营风险",
       "priority": "高",
@@ -3061,23 +3078,6 @@
       "score": 34,
       "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
       "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
-      "confidence": "公开网络情报，需人工复核"
-    },
-    {
-      "id": "50ca1a2cb50c",
-      "title": "2025年中国金饰消费趋势洞察: 需求放缓，机遇蕴藏",
-      "summary": "2025年中国金饰消费趋势洞察: 需求放缓，机遇蕴藏 &nbsp;&nbsp; World Gold Council",
-      "source": "金价与黄金消费",
-      "sourceId": "gold-price",
-      "group": "macro",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaajYxWkxGSDZiVkF4Mmd4cWRSRXB0WEJOSlVqUGRYRGFfTlpaaVQyNGttY0RtQ2liTmdvbXROLW4zZ01CTjNDRE5VcU5vN0JrUUNKTjEyOVZjRmYzY1owVVFGOUtuOUp0ZS1TbzFHbEd1Yy1tWm5v?oc=5",
-      "publishedAt": "2025-07-30T07:00:00.000Z",
-      "weight": 1.3,
-      "category": "经营风险",
-      "priority": "中高",
-      "score": 34,
-      "impact": "可能影响金价周期下的消费意愿、库存周转、加盟质量或经营现金流，需要前置跟踪。",
-      "action": "加入风险看板，补充内部经营指标后形成董事长周度预警。",
       "confidence": "公开网络情报，需人工复核"
     },
     {
@@ -3132,20 +3132,20 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "51ebaba3c709",
-      "title": "从“广”入“深”换航道，周大福一年涨了900亿",
-      "summary": "从“广”入“深”换航道，周大福一年涨了900亿 &nbsp;&nbsp; 维科号",
+      "id": "388f2e5a2912",
+      "title": "【CGS-NDI研究】东盟经济系列：“增长滤镜”下的东盟消费潜力再评估",
+      "summary": "【CGS-NDI研究】东盟经济系列：“增长滤镜”下的东盟消费潜力再评估 &nbsp;&nbsp; 新浪财经",
       "source": "东南亚珠宝与黄金市场",
       "sourceId": "sea-expansion",
       "group": "overseas",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQVF9vZEY3dnE2TWQwamVBWW5JeDI5YVRua3JEM2VCaHZMOWhSb19BcWVPSE51NFhsb0lfWVZFeFJJbUlZNEdpOVI1UXVVaWMzQnc?oc=5",
-      "publishedAt": "2025-10-27T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2xTNVpKcDM5V0tZdDR6X3lVSXpKVnRmUjRXNHhDak90eEtlSVp2UFFtN3BRS2FLSlcxSU11WjlBVjZjWnBncW5xSlF5NVppV3ZrMmR2REV6bk56NU1xR2w4OWRNX1lUNEVOd2E1VmpUZ29zQ3FUY0tCcU5iR3RFNDZERm80Zw?oc=5",
+      "publishedAt": "2025-10-15T07:00:00.000Z",
       "weight": 1.2,
-      "category": "竞品观察",
-      "priority": "中",
+      "category": "战略机会",
+      "priority": "中高",
       "score": 30,
-      "impact": "可用于判断竞品在产品、渠道、品牌表达和年轻化上的动作，避免同质化竞争。",
-      "action": "纳入竞品周报，拆解其新品、渠道、传播和价格带动作。",
+      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
+      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
       "confidence": "公开网络情报，需人工复核"
     },
     {
@@ -3166,37 +3166,20 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "727fb9a27469",
-      "title": "关店风波后，周大福半年涨了600亿",
-      "summary": "关店风波后，周大福半年涨了600亿 &nbsp;&nbsp; 36氪",
+      "id": "de8f7c2bb982",
+      "title": "想变、懂变、敢变——周大福珠宝在变革中稳健穿越行业周期",
+      "summary": "想变、懂变、敢变——周大福珠宝在变革中稳健穿越行业周期 &nbsp;&nbsp; 新华网客户端",
       "source": "东南亚珠宝与黄金市场",
       "sourceId": "sea-expansion",
       "group": "overseas",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FNUl3MEhOWlE2bTZTOVpIUTBoTDlmenhrUEt0MTdQUnptZ0UwUjgtRWdJdUx0WDBLaURHZnhWaHdtYzFlOWpaS09GcnVUQQ?oc=5",
-      "publishedAt": "2025-06-23T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEM3UXZ4bDN1WFBDcUx1SV9HVE83WTVDSWhDNWlDYk1XRWxiaU1rOUgwWU1ESGhlNWdBbVpYVUhuLTlwWFB2ZDQ3UGFuWTViWWZwUHRVckhad21CTjRSNUJmYzRST28wRzl2NF96aEdLd3RRSFA1Q1J3UU84dTllQUxua2h1VFpUeE9fMjB0TQ?oc=5",
+      "publishedAt": "2025-03-27T07:00:00.000Z",
       "weight": 1.2,
       "category": "竞品观察",
-      "priority": "中",
+      "priority": "中高",
       "score": 30,
       "impact": "可用于判断竞品在产品、渠道、品牌表达和年轻化上的动作，避免同质化竞争。",
       "action": "纳入竞品周报，拆解其新品、渠道、传播和价格带动作。",
-      "confidence": "公开网络情报，需人工复核"
-    },
-    {
-      "id": "87145737d53e",
-      "title": "老铺黄金出海捞金",
-      "summary": "老铺黄金出海捞金 &nbsp;&nbsp; 京报网",
-      "source": "东南亚珠宝与黄金市场",
-      "sourceId": "sea-expansion",
-      "group": "overseas",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQVGFyanBUdlRaaGNNYUpWRlUzT1FZemxFZTJiMGxhWEVPM3IyYjFfU3VReDZDMlJoZkh6SF9fX0gtWXl6OC1NVjZZVTAwdTQ0dHN0RkszRVhQaHV6SF9mNVpVRGVNTnRMUkI1X05BSjBUZw?oc=5",
-      "publishedAt": "2025-02-25T08:00:00.000Z",
-      "weight": 1.2,
-      "category": "出海机会",
-      "priority": "高",
-      "score": 30,
-      "impact": "有助于判断海外市场的客群、产品、价格带和内容表达是否具备复制价值。",
-      "action": "沉淀国家市场假设卡，并标注需要业务部门验证的数据。",
       "confidence": "公开网络情报，需人工复核"
     },
     {
@@ -3207,7 +3190,7 @@
       "sourceId": "jewelry-trend",
       "group": "trend",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekl2Zmlja1pRMzlDak1tZWp1SGVVTTk5ZVJpU2VhNEtKUVBlX1dYNHFOcGotWEtGdnJ3dFlLNnd3TDNtZkM1UUtYaXZXQl9EVTl3eTdrdUZLTWRENmlQNFVubFo4RnpnRTdpeENzdDJXVElxZTNraV9ocVNhc0I2YUlscXNYc1dqNTRsSkNWTHJHQ2M?oc=5",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
       "weight": 1.15,
       "category": "战略机会",
       "priority": "中",
@@ -3217,14 +3200,14 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "298351ac098f",
-      "title": "黄金消费有变化，大金镯不香了？",
-      "summary": "黄金消费有变化，大金镯不香了？ &nbsp;&nbsp; 封面新闻",
+      "id": "fa239c89e6f1",
+      "title": "黄金消费逻辑生变：从“买黄金”到“买设计”，珠宝品牌如何重塑价值？",
+      "summary": "黄金消费逻辑生变：从“买黄金”到“买设计”，珠宝品牌如何重塑价值？ &nbsp;&nbsp; mrjjxw.com",
       "source": "金价与黄金消费",
       "sourceId": "gold-price",
       "group": "macro",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51SkNHcVJ4OF8ta25iV1dIWGFyeVB4R3BublE0REN6YkZ3TlF4RXFHTjB1ZEdvOF9nTmRtOXh2c3l0MGV3SEc3RUJ0UTd3bUJrQjJVMmdLejVRNU9qOWp4WjNBUHVCV2htVFUwVlM4TFFXRFFrQ0paNHdB?oc=5",
-      "publishedAt": "2026-10-29T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwNEJVS0kzUVd3VnBZcnRlQ0t0dmRnWlNFTmUwM0lmaXp1cWFzdHNqM0RXbGN0dUhzYXJnZEpXMXVDZ1JOdk1ITTlsYVNUOUQtVWlzZ1V4YkU4aFNjY3ZLSDhGc1VQZw?oc=5",
+      "publishedAt": "2026-10-22T07:00:00.000Z",
       "weight": 1.3,
       "category": "战略机会",
       "priority": "中高",
@@ -3251,18 +3234,18 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "267668ffcbe5",
-      "title": "带未申报珠宝从兀兰关卡入境 女子逃税被罚款1万多元",
-      "summary": "带未申报珠宝从兀兰关卡入境 女子逃税被罚款1万多元 &nbsp;&nbsp; 8world",
-      "source": "东南亚珠宝与黄金市场",
-      "sourceId": "sea-expansion",
-      "group": "overseas",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQnZuU2ZmVnVxYVpidy14WnZranNwNVljb2NCWUplRTBNSGUwZmtYa3dEOUpKRWJKLUNPRUVQNi10eUlDbVQ5VnNVbjdVc1BXNU9nR29abm9mRVFhSExIZEVhOUd1djBLM1RENFBVRlUzMkZTbnNEX3lqeHlJanVfWnpWeHZDYVlTTFAzRWtCZEF4NWhTdnpncEZmdDF4SUJaUXpyVFA4eXYwUFlNeWc?oc=5",
-      "publishedAt": "2026-08-17T07:00:00.000Z",
-      "weight": 1.2,
+      "id": "dfd4abfbfe04",
+      "title": "避险光环褪去，黄金消费降温",
+      "summary": "避险光环褪去，黄金消费降温 &nbsp;&nbsp; ThePaper.cn",
+      "source": "金价与黄金消费",
+      "sourceId": "gold-price",
+      "group": "macro",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oUTBOaTN0Wk44c3NpbjA4dzJENVh3RUFhaGJ4QTNtcDdpWmN5N2NVRUFTM3hBeVRuUHZLam15WldJUHVMOGFlVEo1QnNHUEJ3eHV3TVFHM3YtLUJ1T3JyQg?oc=5",
+      "publishedAt": "2026-10-21T07:00:00.000Z",
+      "weight": 1.3,
       "category": "战略机会",
       "priority": "中高",
-      "score": 24,
+      "score": 28,
       "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
       "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
       "confidence": "公开网络情报，需人工复核"
