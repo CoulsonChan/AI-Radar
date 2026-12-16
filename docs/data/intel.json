@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-15T19:39:32.763Z",
+  "generatedAt": "2026-12-16T11:49:17.541Z",
   "mode": "live",
   "gold": {
     "id": "au9999",
     "symbol": "AU9999",
     "source": "上金所 Au99.99",
-    "price": 803.88,
+    "price": 795.88,
     "previousClose": 798.46,
     "open": 796.6,
     "high": 803.88,
     "low": 791.1,
-    "change": 5.42,
-    "changePercent": 0.68,
+    "change": -2.58,
+    "changePercent": -0.32,
     "unit": "CNY/g",
-    "updatedAt": "2026-12-15T18:29:55.000Z",
+    "updatedAt": "2026-12-16T07:45:00.000Z",
     "status": "live"
   },
   "goldMarket": {
@@ -21,15 +21,15 @@
       "id": "au9999",
       "symbol": "AU9999",
       "source": "上金所 Au99.99",
-      "price": 803.88,
+      "price": 795.88,
       "previousClose": 798.46,
       "open": 796.6,
       "high": 803.88,
       "low": 791.1,
-      "change": 5.42,
-      "changePercent": 0.68,
+      "change": -2.58,
+      "changePercent": -0.32,
       "unit": "CNY/g",
-      "updatedAt": "2026-12-15T18:29:55.000Z",
+      "updatedAt": "2026-12-16T07:45:00.000Z",
       "status": "live"
     },
     "secondary": [
@@ -37,45 +37,30 @@
         "id": "autd",
         "symbol": "AUTD",
         "source": "黄金 T+D",
-        "price": 801.59,
+        "price": 795.47,
         "previousClose": 798.44,
         "open": 794.61,
         "high": 803,
         "low": 791.39,
-        "change": 3.15,
-        "changePercent": 0.9,
+        "change": -2.97,
+        "changePercent": 0.13,
         "unit": "CNY/g",
-        "updatedAt": "2026-12-15T18:29:55.000Z",
-        "status": "live"
-      },
-      {
-        "id": "xau-usd",
-        "symbol": "XAU",
-        "source": "伦敦现货金",
-        "price": 3716.77,
-        "previousClose": 3666.03,
-        "open": 3664.89,
-        "high": 3726.68,
-        "low": 3653.13,
-        "change": 50.74,
-        "changePercent": 1.38,
-        "unit": "USD/oz",
-        "updatedAt": "2026-12-15T19:39:23.000Z",
+        "updatedAt": "2026-12-16T07:45:00.000Z",
         "status": "live"
       },
       {
         "id": "comex-gold",
         "symbol": "GC00Y",
         "source": "COMEX 黄金",
-        "price": 3734.9,
-        "previousClose": 3689.6,
-        "open": 3686.1,
-        "high": 3748.2,
-        "low": 3673.3,
-        "change": 45.3,
-        "changePercent": 1.23,
+        "price": 3680.9,
+        "previousClose": 3738.1,
+        "open": 3725,
+        "high": 3727.2,
+        "low": 3666.9,
+        "change": -57.2,
+        "changePercent": -1.53,
         "unit": "USD/oz",
-        "updatedAt": "2026-12-15T19:29:24.000Z",
+        "updatedAt": "2026-12-16T11:38:09.000Z",
         "status": "live"
       }
     ],
@@ -85,71 +70,35 @@
         "price": 798.46
       },
       {
-        "time": "2026-12-15 20:05",
-        "price": 796.6
-      },
-      {
         "time": "2026-12-15 20:10",
         "price": 796.83
-      },
-      {
-        "time": "2026-12-15 20:15",
-        "price": 796.81
       },
       {
         "time": "2026-12-15 20:20",
         "price": 796.81
       },
       {
-        "time": "2026-12-15 20:25",
-        "price": 798.58
-      },
-      {
         "time": "2026-12-15 20:30",
         "price": 796.9
-      },
-      {
-        "time": "2026-12-15 20:35",
-        "price": 798
       },
       {
         "time": "2026-12-15 20:40",
         "price": 797.2
       },
       {
-        "time": "2026-12-15 20:45",
-        "price": 797.21
-      },
-      {
         "time": "2026-12-15 20:50",
         "price": 798.96
-      },
-      {
-        "time": "2026-12-15 20:55",
-        "price": 798
       },
       {
         "time": "2026-12-15 21:00",
         "price": 799.78
       },
       {
-        "time": "2026-12-15 21:05",
-        "price": 799
-      },
-      {
         "time": "2026-12-15 21:10",
         "price": 797.4
       },
       {
-        "time": "2026-12-15 21:15",
-        "price": 798
-      },
-      {
         "time": "2026-12-15 21:20",
-        "price": 798
-      },
-      {
-        "time": "2026-12-15 21:25",
         "price": 798
       },
       {
@@ -157,31 +106,15 @@
         "price": 799.97
       },
       {
-        "time": "2026-12-15 21:35",
-        "price": 797.42
-      },
-      {
         "time": "2026-12-15 21:40",
         "price": 796
-      },
-      {
-        "time": "2026-12-15 21:45",
-        "price": 796.02
       },
       {
         "time": "2026-12-15 21:50",
         "price": 797.9
       },
       {
-        "time": "2026-12-15 21:55",
-        "price": 793.3
-      },
-      {
         "time": "2026-12-15 22:00",
-        "price": 791.2
-      },
-      {
-        "time": "2026-12-15 22:05",
         "price": 791.2
       },
       {
@@ -189,31 +122,15 @@
         "price": 795.98
       },
       {
-        "time": "2026-12-15 22:15",
-        "price": 796.9
-      },
-      {
         "time": "2026-12-15 22:20",
         "price": 796.9
-      },
-      {
-        "time": "2026-12-15 22:25",
-        "price": 798.96
       },
       {
         "time": "2026-12-15 22:30",
         "price": 794.51
       },
       {
-        "time": "2026-12-15 22:35",
-        "price": 794.6
-      },
-      {
         "time": "2026-12-15 22:40",
-        "price": 797
-      },
-      {
-        "time": "2026-12-15 22:45",
         "price": 797
       },
       {
@@ -221,15 +138,7 @@
         "price": 794
       },
       {
-        "time": "2026-12-15 22:55",
-        "price": 797.98
-      },
-      {
         "time": "2026-12-15 23:00",
-        "price": 797.98
-      },
-      {
-        "time": "2026-12-15 23:05",
         "price": 797.98
       },
       {
@@ -237,15 +146,7 @@
         "price": 797.98
       },
       {
-        "time": "2026-12-15 23:15",
-        "price": 797.98
-      },
-      {
         "time": "2026-12-15 23:20",
-        "price": 797.98
-      },
-      {
-        "time": "2026-12-15 23:25",
         "price": 797.98
       },
       {
@@ -253,15 +154,7 @@
         "price": 794
       },
       {
-        "time": "2026-12-15 23:35",
-        "price": 794
-      },
-      {
         "time": "2026-12-15 23:40",
-        "price": 793.78
-      },
-      {
-        "time": "2026-12-15 23:45",
         "price": 793.78
       },
       {
@@ -269,15 +162,7 @@
         "price": 793.78
       },
       {
-        "time": "2026-12-15 23:55",
-        "price": 793.78
-      },
-      {
         "time": "2026-12-16 00:00",
-        "price": 793.78
-      },
-      {
-        "time": "2026-12-16 00:05",
         "price": 793.78
       },
       {
@@ -285,15 +170,7 @@
         "price": 793.78
       },
       {
-        "time": "2026-12-16 00:15",
-        "price": 793.78
-      },
-      {
         "time": "2026-12-16 00:20",
-        "price": 793.78
-      },
-      {
-        "time": "2026-12-16 00:25",
         "price": 793.78
       },
       {
@@ -301,15 +178,7 @@
         "price": 793.78
       },
       {
-        "time": "2026-12-16 00:35",
-        "price": 793.78
-      },
-      {
         "time": "2026-12-16 00:40",
-        "price": 793.78
-      },
-      {
-        "time": "2026-12-16 00:45",
         "price": 793.78
       },
       {
@@ -317,15 +186,7 @@
         "price": 793.78
       },
       {
-        "time": "2026-12-16 00:55",
-        "price": 793.78
-      },
-      {
         "time": "2026-12-16 01:00",
-        "price": 793.78
-      },
-      {
-        "time": "2026-12-16 01:05",
         "price": 793.78
       },
       {
@@ -333,15 +194,7 @@
         "price": 793.78
       },
       {
-        "time": "2026-12-16 01:15",
-        "price": 793.78
-      },
-      {
         "time": "2026-12-16 01:20",
-        "price": 793.78
-      },
-      {
-        "time": "2026-12-16 01:25",
         "price": 793.78
       },
       {
@@ -349,15 +202,7 @@
         "price": 793.78
       },
       {
-        "time": "2026-12-16 01:35",
-        "price": 793.78
-      },
-      {
         "time": "2026-12-16 01:40",
-        "price": 793.78
-      },
-      {
-        "time": "2026-12-16 01:45",
         "price": 793.78
       },
       {
@@ -365,23 +210,11 @@
         "price": 793.78
       },
       {
-        "time": "2026-12-16 01:55",
-        "price": 793.78
-      },
-      {
         "time": "2026-12-16 02:00",
         "price": 800
       },
       {
-        "time": "2026-12-16 02:05",
-        "price": 803.88
-      },
-      {
         "time": "2026-12-16 02:10",
-        "price": 803.88
-      },
-      {
-        "time": "2026-12-16 02:15",
         "price": 803.88
       },
       {
@@ -389,20 +222,212 @@
         "price": 803.88
       },
       {
-        "time": "2026-12-16 02:25",
+        "time": "2026-12-16 02:30",
         "price": 803.88
       },
       {
-        "time": "2026-12-16 02:29",
-        "price": 803.88
+        "time": "2026-12-16 09:10",
+        "price": 795.7
+      },
+      {
+        "time": "2026-12-16 09:20",
+        "price": 796.2
+      },
+      {
+        "time": "2026-12-16 09:30",
+        "price": 795
+      },
+      {
+        "time": "2026-12-16 09:40",
+        "price": 795.9
+      },
+      {
+        "time": "2026-12-16 09:50",
+        "price": 794.13
+      },
+      {
+        "time": "2026-12-16 10:00",
+        "price": 795.2
+      },
+      {
+        "time": "2026-12-16 10:10",
+        "price": 794.3
+      },
+      {
+        "time": "2026-12-16 10:20",
+        "price": 793.6
+      },
+      {
+        "time": "2026-12-16 10:30",
+        "price": 794
+      },
+      {
+        "time": "2026-12-16 10:40",
+        "price": 795
+      },
+      {
+        "time": "2026-12-16 10:50",
+        "price": 795.39
+      },
+      {
+        "time": "2026-12-16 11:00",
+        "price": 795.9
+      },
+      {
+        "time": "2026-12-16 11:10",
+        "price": 797
+      },
+      {
+        "time": "2026-12-16 11:20",
+        "price": 797.29
+      },
+      {
+        "time": "2026-12-16 11:30",
+        "price": 795.6
+      },
+      {
+        "time": "2026-12-16 11:40",
+        "price": 795.8
+      },
+      {
+        "time": "2026-12-16 11:50",
+        "price": 796.89
+      },
+      {
+        "time": "2026-12-16 12:00",
+        "price": 797
+      },
+      {
+        "time": "2026-12-16 12:10",
+        "price": 797
+      },
+      {
+        "time": "2026-12-16 12:20",
+        "price": 797.11
+      },
+      {
+        "time": "2026-12-16 12:30",
+        "price": 797.51
+      },
+      {
+        "time": "2026-12-16 12:40",
+        "price": 796.7
+      },
+      {
+        "time": "2026-12-16 12:50",
+        "price": 796.35
+      },
+      {
+        "time": "2026-12-16 13:00",
+        "price": 797
+      },
+      {
+        "time": "2026-12-16 13:10",
+        "price": 796.62
+      },
+      {
+        "time": "2026-12-16 13:20",
+        "price": 797.21
+      },
+      {
+        "time": "2026-12-16 13:30",
+        "price": 797
+      },
+      {
+        "time": "2026-12-16 13:40",
+        "price": 797
+      },
+      {
+        "time": "2026-12-16 13:50",
+        "price": 795.7
+      },
+      {
+        "time": "2026-12-16 14:00",
+        "price": 796
+      },
+      {
+        "time": "2026-12-16 14:10",
+        "price": 795.4
+      },
+      {
+        "time": "2026-12-16 14:20",
+        "price": 795.41
+      },
+      {
+        "time": "2026-12-16 14:30",
+        "price": 794.9
+      },
+      {
+        "time": "2026-12-16 14:40",
+        "price": 794.78
+      },
+      {
+        "time": "2026-12-16 14:50",
+        "price": 795
+      },
+      {
+        "time": "2026-12-16 15:00",
+        "price": 795.39
+      },
+      {
+        "time": "2026-12-16 15:10",
+        "price": 795.02
+      },
+      {
+        "time": "2026-12-16 15:20",
+        "price": 794.84
+      },
+      {
+        "time": "2026-12-16 15:30",
+        "price": 795.85
       }
     ],
     "refreshSeconds": 60,
     "sourceUrl": "https://www.sge.com.cn/sjzx/yshqbg",
-    "checkedAt": "2026-12-15T19:39:26.113Z",
+    "checkedAt": "2026-12-16T11:49:11.015Z",
     "status": "live"
   },
   "products": [
+    {
+      "id": "yvmin-new-in:8324008444104",
+      "productId": "8324008444104",
+      "storeId": "yvmin-new-in",
+      "brand": "YVMIN",
+      "storeName": "YVMIN New Products",
+      "platform": "品牌官网",
+      "title": "Orchard / Fabric Hat Charm Detachable Pearl Necklace",
+      "price": 194,
+      "currency": "USD",
+      "priceLabel": "US$ 194",
+      "url": "https://yvmin.com/products/orchard-fabric-hat-charm-detachable-pearl-necklace",
+      "image": "https://cdn.shopify.com/s/files/1/0579/5305/9016/files/3_c9d03184-3e9b-494e-9ad4-d035c285ad1f.png?v=1782187416",
+      "listedOrder": 1,
+      "sourcePublishedAt": "2026-12-16T03:07:07.000Z",
+      "firstSeenAt": "2026-12-16T11:49:16.345Z",
+      "lastSeenAt": "2026-12-16T11:49:16.345Z",
+      "isNew": true,
+      "official": true
+    },
+    {
+      "id": "yvmin-new-in:8324009885896",
+      "productId": "8324009885896",
+      "storeId": "yvmin-new-in",
+      "brand": "YVMIN",
+      "storeName": "YVMIN New Products",
+      "platform": "品牌官网",
+      "title": "Orchard / Fabric Hat Pearl Drop Earrings",
+      "price": 194,
+      "currency": "USD",
+      "priceLabel": "US$ 194",
+      "url": "https://yvmin.com/products/orchard-fabric-hat-pearl-drop-earrings",
+      "image": "https://cdn.shopify.com/s/files/1/0579/5305/9016/files/3_103f0b1b-f8dc-4830-97b2-60df3d6ea2f6.png?v=1782189883",
+      "listedOrder": 2,
+      "sourcePublishedAt": "2026-12-16T03:06:15.000Z",
+      "firstSeenAt": "2026-12-16T11:49:16.345Z",
+      "lastSeenAt": "2026-12-16T11:49:16.345Z",
+      "isNew": true,
+      "official": true
+    },
     {
       "id": "swarovski-new-in:5699568",
       "productId": "5699568",
@@ -419,7 +444,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-12-15T19:39:32.125Z",
-      "lastSeenAt": "2026-12-15T19:39:32.125Z",
+      "lastSeenAt": "2026-12-16T11:49:17.215Z",
       "isNew": true,
       "official": true
     },
@@ -439,7 +464,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-12-15T19:39:32.125Z",
-      "lastSeenAt": "2026-12-15T19:39:32.125Z",
+      "lastSeenAt": "2026-12-16T11:49:17.216Z",
       "isNew": true,
       "official": true
     },
@@ -459,7 +484,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-12-15T19:39:32.125Z",
-      "lastSeenAt": "2026-12-15T19:39:32.125Z",
+      "lastSeenAt": "2026-12-16T11:49:17.216Z",
       "isNew": true,
       "official": true
     },
@@ -479,7 +504,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-12-15T19:39:32.125Z",
-      "lastSeenAt": "2026-12-15T19:39:32.125Z",
+      "lastSeenAt": "2026-12-16T11:49:17.216Z",
       "isNew": true,
       "official": true
     },
@@ -499,7 +524,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-12-15T19:39:32.125Z",
-      "lastSeenAt": "2026-12-15T19:39:32.125Z",
+      "lastSeenAt": "2026-12-16T11:49:17.216Z",
       "isNew": true,
       "official": true
     },
@@ -519,7 +544,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-12-15T19:39:32.125Z",
-      "lastSeenAt": "2026-12-15T19:39:32.125Z",
+      "lastSeenAt": "2026-12-16T11:49:17.216Z",
       "isNew": true,
       "official": true
     },
@@ -539,7 +564,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-12-15T19:39:32.125Z",
-      "lastSeenAt": "2026-12-15T19:39:32.125Z",
+      "lastSeenAt": "2026-12-16T11:49:17.216Z",
       "isNew": true,
       "official": true
     },
@@ -559,7 +584,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-12-15T19:39:32.125Z",
-      "lastSeenAt": "2026-12-15T19:39:32.125Z",
+      "lastSeenAt": "2026-12-16T11:49:17.216Z",
       "isNew": true,
       "official": true
     },
@@ -579,7 +604,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-12-15T08:46:19.000Z",
       "firstSeenAt": "2026-12-15T19:39:30.948Z",
-      "lastSeenAt": "2026-12-15T19:39:30.948Z",
+      "lastSeenAt": "2026-12-16T11:49:15.885Z",
       "isNew": true,
       "official": true
     },
@@ -599,7 +624,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-12-15T07:05:59.000Z",
       "firstSeenAt": "2026-12-15T19:39:30.948Z",
-      "lastSeenAt": "2026-12-15T19:39:30.948Z",
+      "lastSeenAt": "2026-12-16T11:49:15.885Z",
       "isNew": true,
       "official": true
     },
@@ -619,7 +644,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-12-11T15:04:28.000Z",
       "firstSeenAt": "2026-12-12T14:55:21.695Z",
-      "lastSeenAt": "2026-12-15T19:39:31.368Z",
+      "lastSeenAt": "2026-12-16T11:49:16.226Z",
       "isNew": false,
       "official": true
     },
@@ -639,7 +664,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-12-11T09:52:46.000Z",
       "firstSeenAt": "2026-12-11T15:24:22.062Z",
-      "lastSeenAt": "2026-12-15T19:39:30.949Z",
+      "lastSeenAt": "2026-12-16T11:49:15.885Z",
       "isNew": false,
       "official": true
     },
@@ -650,16 +675,16 @@
       "brand": "六福珠宝",
       "storeName": "六福珠宝新品",
       "platform": "品牌官网",
-      "title": "【新品预售】六福珠宝樱花铂950吊坠手工绕金线五瓣花挂坠女款计价L19P0029DS",
-      "price": 600,
+      "title": "【16日上新】六福珠宝樱花铂950吊坠手工绕金线五瓣花挂坠女款计价L19P0029DS",
+      "price": 593,
       "currency": "CNY",
-      "priceLabel": "¥ 600",
+      "priceLabel": "¥ 593",
       "url": "https://www.lukfookeshop.com.cn/lfg-category/charm/L19P0029DS",
       "image": "https://www.lukfookeshop.com.cn/group1/M00/06/FA/wKgAWGsbcueAUGCNAA0QwACdjH8874.jpg",
       "listedOrder": 1,
       "sourcePublishedAt": "2026-12-11T03:50:00.000Z",
       "firstSeenAt": "2026-12-11T15:24:23.816Z",
-      "lastSeenAt": "2026-12-15T19:39:32.762Z",
+      "lastSeenAt": "2026-12-16T11:49:17.540Z",
       "isNew": false,
       "official": true
     },
@@ -679,7 +704,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-12-11T03:35:33.000Z",
       "firstSeenAt": "2026-12-11T15:24:23.816Z",
-      "lastSeenAt": "2026-12-15T19:39:32.762Z",
+      "lastSeenAt": "2026-12-16T11:49:17.540Z",
       "isNew": false,
       "official": true
     },
@@ -699,7 +724,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-12-11T02:39:21.000Z",
       "firstSeenAt": "2026-12-11T15:24:23.817Z",
-      "lastSeenAt": "2026-12-15T19:39:32.762Z",
+      "lastSeenAt": "2026-12-16T11:49:17.540Z",
       "isNew": false,
       "official": true
     },
@@ -719,7 +744,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-12-11T02:36:26.000Z",
       "firstSeenAt": "2026-12-11T15:24:23.817Z",
-      "lastSeenAt": "2026-12-15T19:39:32.762Z",
+      "lastSeenAt": "2026-12-16T11:49:17.540Z",
       "isNew": false,
       "official": true
     },
@@ -739,7 +764,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-12-11T02:31:56.000Z",
       "firstSeenAt": "2026-12-11T15:24:23.817Z",
-      "lastSeenAt": "2026-12-15T19:39:32.762Z",
+      "lastSeenAt": "2026-12-16T11:49:17.540Z",
       "isNew": false,
       "official": true
     },
@@ -759,7 +784,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-12-11T02:23:58.000Z",
       "firstSeenAt": "2026-12-11T15:24:23.817Z",
-      "lastSeenAt": "2026-12-15T19:39:32.762Z",
+      "lastSeenAt": "2026-12-16T11:49:17.540Z",
       "isNew": false,
       "official": true
     },
@@ -779,7 +804,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-12-10T06:39:09.000Z",
       "firstSeenAt": "2026-12-11T15:24:23.817Z",
-      "lastSeenAt": "2026-12-15T19:39:32.762Z",
+      "lastSeenAt": "2026-12-16T11:49:17.540Z",
       "isNew": false,
       "official": true
     },
@@ -790,16 +815,16 @@
       "brand": "六福珠宝",
       "storeName": "六福珠宝新品",
       "platform": "品牌官网",
-      "title": "【15日上新】六福珠宝光影金小鱼黄金耳钉车花金鱼足金耳环女款计价L19G0028DZ",
-      "price": 891,
+      "title": "【15日上新】六福珠宝光影金小鱼黄金耳钉耳环女5G闪耀足金耳饰计价L19G0028DZ新品1216",
+      "price": 894,
       "currency": "CNY",
-      "priceLabel": "¥ 891",
+      "priceLabel": "¥ 894",
       "url": "https://www.lukfookeshop.com.cn/lfg-category/earring/L19G0028DZ",
       "image": "https://www.lukfookeshop.com.cn/group1/M00/06/F9/wKgAWGsaR5yAZvAXAA2ouhfdVtc030.jpg",
       "listedOrder": 8,
       "sourcePublishedAt": "2026-12-10T06:32:37.000Z",
       "firstSeenAt": "2026-12-11T15:24:23.817Z",
-      "lastSeenAt": "2026-12-15T19:39:32.762Z",
+      "lastSeenAt": "2026-12-16T11:49:17.540Z",
       "isNew": false,
       "official": true
     },
@@ -819,7 +844,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-12-05T07:54:04.000Z",
       "firstSeenAt": "2026-12-11T15:24:22.062Z",
-      "lastSeenAt": "2026-12-15T19:39:30.949Z",
+      "lastSeenAt": "2026-12-16T11:49:15.885Z",
       "isNew": false,
       "official": true
     },
@@ -839,7 +864,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-12-05T06:21:48.000Z",
       "firstSeenAt": "2026-12-11T15:24:22.062Z",
-      "lastSeenAt": "2026-12-15T19:39:30.949Z",
+      "lastSeenAt": "2026-12-16T11:49:15.886Z",
       "isNew": false,
       "official": true
     },
@@ -859,7 +884,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-12-04T15:03:43.000Z",
       "firstSeenAt": "2026-12-11T15:24:22.716Z",
-      "lastSeenAt": "2026-12-15T19:39:31.522Z",
+      "lastSeenAt": "2026-12-16T11:49:16.414Z",
       "isNew": false,
       "official": true
     },
@@ -879,7 +904,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-12-04T14:39:03.000Z",
       "firstSeenAt": "2026-12-05T08:03:03.893Z",
-      "lastSeenAt": "2026-12-15T19:39:31.522Z",
+      "lastSeenAt": "2026-12-16T11:49:16.414Z",
       "isNew": false,
       "official": true
     },
@@ -899,7 +924,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-12-04T06:34:53.000Z",
       "firstSeenAt": "2026-12-05T08:03:04.080Z",
-      "lastSeenAt": "2026-12-15T19:39:31.508Z",
+      "lastSeenAt": "2026-12-16T11:49:16.465Z",
       "isNew": false,
       "official": true
     },
@@ -919,7 +944,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-12-04T06:34:52.000Z",
       "firstSeenAt": "2026-12-05T08:03:04.081Z",
-      "lastSeenAt": "2026-12-15T19:39:31.508Z",
+      "lastSeenAt": "2026-12-16T11:49:16.465Z",
       "isNew": false,
       "official": true
     },
@@ -939,7 +964,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-12-04T06:34:51.000Z",
       "firstSeenAt": "2026-12-05T08:03:04.081Z",
-      "lastSeenAt": "2026-12-15T19:39:31.508Z",
+      "lastSeenAt": "2026-12-16T11:49:16.465Z",
       "isNew": false,
       "official": true
     },
@@ -959,7 +984,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-12-04T06:34:50.000Z",
       "firstSeenAt": "2026-12-05T08:03:04.081Z",
-      "lastSeenAt": "2026-12-15T19:39:31.508Z",
+      "lastSeenAt": "2026-12-16T11:49:16.465Z",
       "isNew": false,
       "official": true
     },
@@ -979,7 +1004,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-12-04T06:34:49.000Z",
       "firstSeenAt": "2026-12-05T08:03:04.081Z",
-      "lastSeenAt": "2026-12-15T19:39:31.508Z",
+      "lastSeenAt": "2026-12-16T11:49:16.465Z",
       "isNew": false,
       "official": true
     },
@@ -999,7 +1024,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-12-04T06:34:48.000Z",
       "firstSeenAt": "2026-12-05T08:03:04.081Z",
-      "lastSeenAt": "2026-12-15T19:39:31.508Z",
+      "lastSeenAt": "2026-12-16T11:49:16.465Z",
       "isNew": false,
       "official": true
     },
@@ -1019,7 +1044,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-12-04T06:34:47.000Z",
       "firstSeenAt": "2026-12-05T08:03:04.081Z",
-      "lastSeenAt": "2026-12-15T19:39:31.508Z",
+      "lastSeenAt": "2026-12-16T11:49:16.465Z",
       "isNew": false,
       "official": true
     },
@@ -1039,7 +1064,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-12-04T06:34:46.000Z",
       "firstSeenAt": "2026-12-05T08:03:04.081Z",
-      "lastSeenAt": "2026-12-15T19:39:31.508Z",
+      "lastSeenAt": "2026-12-16T11:49:16.465Z",
       "isNew": false,
       "official": true
     },
@@ -1056,10 +1081,10 @@
       "priceLabel": "US$ 155",
       "url": "https://yvmin.com/products/paradise-pearl-limbs-bear-ring",
       "image": "https://cdn.shopify.com/s/files/1/0579/5305/9016/files/2_c2d91a5e-e8c6-48fc-89eb-28e5383cbb38.jpg?v=1740131576",
-      "listedOrder": 1,
+      "listedOrder": 3,
       "sourcePublishedAt": "2026-12-03T09:30:01.000Z",
       "firstSeenAt": "2026-12-04T01:13:38.520Z",
-      "lastSeenAt": "2026-12-15T19:39:31.484Z",
+      "lastSeenAt": "2026-12-16T11:49:16.345Z",
       "isNew": false,
       "official": true
     },
@@ -1079,7 +1104,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-12-02T17:20:41.000Z",
       "firstSeenAt": "2026-12-05T08:03:03.893Z",
-      "lastSeenAt": "2026-12-15T19:39:31.522Z",
+      "lastSeenAt": "2026-12-16T11:49:16.414Z",
       "isNew": false,
       "official": true
     },
@@ -1099,7 +1124,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-12-02T17:20:39.000Z",
       "firstSeenAt": "2026-12-05T08:03:03.893Z",
-      "lastSeenAt": "2026-12-15T19:39:31.522Z",
+      "lastSeenAt": "2026-12-16T11:49:16.414Z",
       "isNew": false,
       "official": true
     },
@@ -1119,7 +1144,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-12-02T14:24:53.000Z",
       "firstSeenAt": "2026-12-02T21:43:26.903Z",
-      "lastSeenAt": "2026-12-15T19:39:31.368Z",
+      "lastSeenAt": "2026-12-16T11:49:16.226Z",
       "isNew": false,
       "official": true
     },
@@ -1139,7 +1164,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-12-02T14:24:51.000Z",
       "firstSeenAt": "2026-11-23T07:53:23.748Z",
-      "lastSeenAt": "2026-12-15T19:39:31.368Z",
+      "lastSeenAt": "2026-12-16T11:49:16.227Z",
       "isNew": false,
       "official": true
     },
@@ -1159,7 +1184,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-12-02T14:24:50.000Z",
       "firstSeenAt": "2026-11-20T07:29:34.791Z",
-      "lastSeenAt": "2026-12-15T19:39:31.368Z",
+      "lastSeenAt": "2026-12-16T11:49:16.227Z",
       "isNew": false,
       "official": true
     },
@@ -1179,7 +1204,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-12-02T14:24:48.000Z",
       "firstSeenAt": "2026-11-20T07:29:34.791Z",
-      "lastSeenAt": "2026-12-15T19:39:31.368Z",
+      "lastSeenAt": "2026-12-16T11:49:16.227Z",
       "isNew": false,
       "official": true
     },
@@ -1199,7 +1224,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-12-02T14:13:14.000Z",
       "firstSeenAt": "2026-12-11T15:24:22.666Z",
-      "lastSeenAt": "2026-12-15T19:39:31.570Z",
+      "lastSeenAt": "2026-12-16T11:49:16.320Z",
       "isNew": false,
       "official": true
     },
@@ -1219,7 +1244,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-12-02T07:57:05.000Z",
       "firstSeenAt": "2026-12-02T21:43:26.582Z",
-      "lastSeenAt": "2026-12-15T19:39:30.949Z",
+      "lastSeenAt": "2026-12-16T11:49:15.886Z",
       "isNew": false,
       "official": true
     },
@@ -1230,7 +1255,7 @@
       "brand": "周大生",
       "storeName": "ChowTaiSeng New Arrivals",
       "platform": "品牌官网",
-      "title": "24K Gold Brushed Gourd Charm",
+      "title": "[Pre-sale] 24K Gold Brushed Gourd Charm",
       "price": 182.4,
       "currency": "USD",
       "priceLabel": "US$ 182.4",
@@ -1239,7 +1264,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-12-02T06:59:13.000Z",
       "firstSeenAt": "2026-12-02T21:43:26.582Z",
-      "lastSeenAt": "2026-12-15T19:39:30.949Z",
+      "lastSeenAt": "2026-12-16T11:49:15.886Z",
       "isNew": false,
       "official": true
     },
@@ -1259,7 +1284,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-12-02T06:28:45.000Z",
       "firstSeenAt": "2026-12-02T21:43:26.582Z",
-      "lastSeenAt": "2026-12-15T19:39:30.949Z",
+      "lastSeenAt": "2026-12-16T11:49:15.886Z",
       "isNew": false,
       "official": true
     },
@@ -1276,10 +1301,10 @@
       "priceLabel": "US$ 80",
       "url": "https://yvmin.com/products/polka-dot-waving-bear-hair-clip",
       "image": "https://cdn.shopify.com/s/files/1/0579/5305/9016/files/19_3ec94117-9be5-4c15-924c-8743ddbb99ac.png?v=1795432965",
-      "listedOrder": 2,
+      "listedOrder": 4,
       "sourcePublishedAt": "2026-11-24T08:06:16.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.610Z",
-      "lastSeenAt": "2026-12-15T19:39:31.484Z",
+      "lastSeenAt": "2026-12-16T11:49:16.345Z",
       "isNew": false,
       "official": true
     },
@@ -1296,10 +1321,10 @@
       "priceLabel": "US$ 211",
       "url": "https://yvmin.com/products/crochet-mini-bunny-bow-necklace",
       "image": "https://cdn.shopify.com/s/files/1/0579/5305/9016/files/2_0e5ff4bc-e0b6-427e-9b3f-67d9fb585014.png?v=1795432701",
-      "listedOrder": 3,
+      "listedOrder": 5,
       "sourcePublishedAt": "2026-11-24T08:06:16.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.610Z",
-      "lastSeenAt": "2026-12-15T19:39:31.484Z",
+      "lastSeenAt": "2026-12-16T11:49:16.345Z",
       "isNew": false,
       "official": true
     },
@@ -1316,10 +1341,10 @@
       "priceLabel": "US$ 240",
       "url": "https://yvmin.com/products/crochet-mini-bunny-bow-pearl-stud-earrings",
       "image": "https://cdn.shopify.com/s/files/1/0579/5305/9016/files/1_32f9a7ec-cf17-4d52-a0fb-ef889f8f5c19.png?v=1795432501",
-      "listedOrder": 4,
+      "listedOrder": 6,
       "sourcePublishedAt": "2026-11-24T08:06:15.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.610Z",
-      "lastSeenAt": "2026-12-15T19:39:31.484Z",
+      "lastSeenAt": "2026-12-16T11:49:16.345Z",
       "isNew": false,
       "official": true
     },
@@ -1336,10 +1361,10 @@
       "priceLabel": "US$ 194",
       "url": "https://yvmin.com/products/crochet-mini-bunny-safety-pin-delicate-chain-necklace",
       "image": "https://cdn.shopify.com/s/files/1/0579/5305/9016/files/2_f8af1320-3b1e-4c0b-bbe8-75bee8c1d860.png?v=1795432370",
-      "listedOrder": 5,
+      "listedOrder": 7,
       "sourcePublishedAt": "2026-11-24T08:06:14.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.610Z",
-      "lastSeenAt": "2026-12-15T19:39:31.484Z",
+      "lastSeenAt": "2026-12-16T11:49:16.345Z",
       "isNew": false,
       "official": true
     },
@@ -1356,50 +1381,10 @@
       "priceLabel": "US$ 457",
       "url": "https://yvmin.com/products/small-multi-layer-pearl-tangled-crying-bear-necklace",
       "image": "https://cdn.shopify.com/s/files/1/0579/5305/9016/files/4_d6649c64-094b-478d-a57c-04e0e9444160.png?v=1795431934",
-      "listedOrder": 6,
+      "listedOrder": 8,
       "sourcePublishedAt": "2026-11-24T08:06:14.000Z",
       "firstSeenAt": "2026-11-24T10:05:39.610Z",
-      "lastSeenAt": "2026-12-15T19:39:31.484Z",
-      "isNew": false,
-      "official": true
-    },
-    {
-      "id": "yvmin-new-in:8356633837768",
-      "productId": "8356633837768",
-      "storeId": "yvmin-new-in",
-      "brand": "YVMIN",
-      "storeName": "YVMIN New Products",
-      "platform": "品牌官网",
-      "title": "Paradise / Layers Daisy Bear Gem Necklace",
-      "price": 600,
-      "currency": "USD",
-      "priceLabel": "US$ 600",
-      "url": "https://yvmin.com/products/ornate-daisy-bear-gem-necklace",
-      "image": "https://cdn.shopify.com/s/files/1/0579/5305/9016/files/1_5cff954c-4edb-4122-b1af-79de996b711b.png?v=1795431934",
-      "listedOrder": 7,
-      "sourcePublishedAt": "2026-11-24T08:06:13.000Z",
-      "firstSeenAt": "2026-11-24T10:05:39.611Z",
-      "lastSeenAt": "2026-12-15T19:39:31.484Z",
-      "isNew": false,
-      "official": true
-    },
-    {
-      "id": "yvmin-new-in:8356633477320",
-      "productId": "8356633477320",
-      "storeId": "yvmin-new-in",
-      "brand": "YVMIN",
-      "storeName": "YVMIN New Products",
-      "platform": "品牌官网",
-      "title": "Paradise / Gem Fragment Watch Choker",
-      "price": 329,
-      "currency": "USD",
-      "priceLabel": "US$ 329",
-      "url": "https://yvmin.com/products/gem-fragment-watch-choker",
-      "image": "https://cdn.shopify.com/s/files/1/0579/5305/9016/files/1_1b888b10-1fbc-4b84-8c27-6ba1fbdac3e6.png?v=1795431792",
-      "listedOrder": 8,
-      "sourcePublishedAt": "2026-11-24T08:06:12.000Z",
-      "firstSeenAt": "2026-11-24T10:05:39.611Z",
-      "lastSeenAt": "2026-12-15T19:39:31.484Z",
+      "lastSeenAt": "2026-12-16T11:49:16.345Z",
       "isNew": false,
       "official": true
     },
@@ -1419,7 +1404,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-11-23T05:48:28.000Z",
       "firstSeenAt": "2026-11-20T07:29:34.791Z",
-      "lastSeenAt": "2026-12-15T19:39:31.368Z",
+      "lastSeenAt": "2026-12-16T11:49:16.227Z",
       "isNew": false,
       "official": true
     },
@@ -1439,7 +1424,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-11-16T16:12:38.000Z",
       "firstSeenAt": "2026-12-05T08:03:03.893Z",
-      "lastSeenAt": "2026-12-15T19:39:31.522Z",
+      "lastSeenAt": "2026-12-16T11:49:16.414Z",
       "isNew": false,
       "official": true
     },
@@ -1459,7 +1444,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-11-16T14:49:52.000Z",
       "firstSeenAt": "2026-12-02T21:43:27.183Z",
-      "lastSeenAt": "2026-12-15T19:39:31.522Z",
+      "lastSeenAt": "2026-12-16T11:49:16.414Z",
       "isNew": false,
       "official": true
     },
@@ -1639,7 +1624,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-11-04T14:36:04.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.898Z",
-      "lastSeenAt": "2026-12-15T19:39:31.393Z",
+      "lastSeenAt": "2026-12-16T11:49:16.285Z",
       "isNew": false,
       "official": true
     },
@@ -1659,7 +1644,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-11-04T14:28:56.000Z",
       "firstSeenAt": "2026-12-14T14:31:47.873Z",
-      "lastSeenAt": "2026-12-15T19:39:31.393Z",
+      "lastSeenAt": "2026-12-16T11:49:16.286Z",
       "isNew": true,
       "official": true
     },
@@ -1679,7 +1664,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-11-04T14:28:49.000Z",
       "firstSeenAt": "2026-11-05T07:00:15.025Z",
-      "lastSeenAt": "2026-12-15T19:39:31.393Z",
+      "lastSeenAt": "2026-12-16T11:49:16.286Z",
       "isNew": false,
       "official": true
     },
@@ -1699,7 +1684,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-11-04T14:28:37.000Z",
       "firstSeenAt": "2026-11-19T07:39:03.188Z",
-      "lastSeenAt": "2026-12-15T19:39:31.393Z",
+      "lastSeenAt": "2026-12-16T11:49:16.286Z",
       "isNew": false,
       "official": true
     },
@@ -1719,7 +1704,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-11-04T14:28:29.000Z",
       "firstSeenAt": "2026-11-05T07:00:15.025Z",
-      "lastSeenAt": "2026-12-15T19:39:31.393Z",
+      "lastSeenAt": "2026-12-16T11:49:16.286Z",
       "isNew": false,
       "official": true
     },
@@ -1739,7 +1724,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-11-04T14:28:21.000Z",
       "firstSeenAt": "2026-12-11T15:24:22.630Z",
-      "lastSeenAt": "2026-12-15T19:39:31.393Z",
+      "lastSeenAt": "2026-12-16T11:49:16.286Z",
       "isNew": false,
       "official": true
     },
@@ -1759,7 +1744,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-11-04T14:27:34.000Z",
       "firstSeenAt": "2026-11-19T07:39:03.188Z",
-      "lastSeenAt": "2026-12-15T19:39:31.393Z",
+      "lastSeenAt": "2026-12-16T11:49:16.286Z",
       "isNew": false,
       "official": true
     },
@@ -1779,7 +1764,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-11-04T08:50:02.000Z",
       "firstSeenAt": "2026-11-05T07:00:14.985Z",
-      "lastSeenAt": "2026-12-15T19:39:31.368Z",
+      "lastSeenAt": "2026-12-16T11:49:16.227Z",
       "isNew": false,
       "official": true
     },
@@ -1799,7 +1784,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-11-04T08:50:00.000Z",
       "firstSeenAt": "2026-11-05T07:00:14.985Z",
-      "lastSeenAt": "2026-12-15T19:39:31.368Z",
+      "lastSeenAt": "2026-12-16T11:49:16.227Z",
       "isNew": false,
       "official": true
     },
@@ -1819,7 +1804,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-10-29T10:35:11.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.899Z",
-      "lastSeenAt": "2026-12-15T19:39:31.393Z",
+      "lastSeenAt": "2026-12-16T11:49:16.286Z",
       "isNew": false,
       "official": true
     },
@@ -1839,7 +1824,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-10-20T13:11:23.000Z",
       "firstSeenAt": "2026-12-08T11:01:22.462Z",
-      "lastSeenAt": "2026-12-15T19:39:31.570Z",
+      "lastSeenAt": "2026-12-16T11:49:16.320Z",
       "isNew": false,
       "official": true
     },
@@ -1859,7 +1844,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-10-20T10:06:22.000Z",
       "firstSeenAt": "2026-10-21T05:00:46.630Z",
-      "lastSeenAt": "2026-12-15T19:39:31.570Z",
+      "lastSeenAt": "2026-12-16T11:49:16.320Z",
       "isNew": false,
       "official": true
     },
@@ -1879,7 +1864,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-09-01T06:46:07.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.960Z",
-      "lastSeenAt": "2026-12-15T19:39:31.570Z",
+      "lastSeenAt": "2026-12-16T11:49:16.320Z",
       "isNew": false,
       "official": true
     },
@@ -2059,7 +2044,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-15T19:39:31.296Z",
+      "lastSeenAt": "2026-12-16T11:49:15.994Z",
       "isNew": false,
       "official": true
     },
@@ -2079,7 +2064,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-15T19:39:31.296Z",
+      "lastSeenAt": "2026-12-16T11:49:15.994Z",
       "isNew": false,
       "official": true
     },
@@ -2099,7 +2084,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-15T19:39:31.296Z",
+      "lastSeenAt": "2026-12-16T11:49:15.994Z",
       "isNew": false,
       "official": true
     },
@@ -2119,7 +2104,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-15T19:39:31.296Z",
+      "lastSeenAt": "2026-12-16T11:49:15.994Z",
       "isNew": false,
       "official": true
     },
@@ -2139,7 +2124,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-15T19:39:31.296Z",
+      "lastSeenAt": "2026-12-16T11:49:15.994Z",
       "isNew": false,
       "official": true
     },
@@ -2159,7 +2144,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-15T19:39:31.296Z",
+      "lastSeenAt": "2026-12-16T11:49:15.994Z",
       "isNew": false,
       "official": true
     },
@@ -2179,7 +2164,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.183Z",
-      "lastSeenAt": "2026-12-15T19:39:31.296Z",
+      "lastSeenAt": "2026-12-16T11:49:15.994Z",
       "isNew": false,
       "official": true
     },
@@ -2199,7 +2184,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": null,
       "firstSeenAt": "2026-07-19T15:26:13.182Z",
-      "lastSeenAt": "2026-12-15T19:39:31.296Z",
+      "lastSeenAt": "2026-12-16T11:49:15.994Z",
       "isNew": false,
       "official": true
     },
@@ -2219,7 +2204,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-06-19T07:56:07.000Z",
       "firstSeenAt": "2026-12-11T15:24:22.667Z",
-      "lastSeenAt": "2026-12-15T19:39:31.570Z",
+      "lastSeenAt": "2026-12-16T11:49:16.320Z",
       "isNew": false,
       "official": true
     },
@@ -2239,7 +2224,7 @@
       "listedOrder": 1,
       "sourcePublishedAt": "2026-05-27T05:45:51.000Z",
       "firstSeenAt": "2026-07-30T03:37:40.514Z",
-      "lastSeenAt": "2026-12-15T19:39:31.351Z",
+      "lastSeenAt": "2026-12-16T11:49:16.131Z",
       "isNew": false,
       "official": true
     },
@@ -2259,7 +2244,7 @@
       "listedOrder": 2,
       "sourcePublishedAt": "2026-05-27T05:45:51.000Z",
       "firstSeenAt": "2026-07-30T03:37:40.514Z",
-      "lastSeenAt": "2026-12-15T19:39:31.351Z",
+      "lastSeenAt": "2026-12-16T11:49:16.132Z",
       "isNew": false,
       "official": true
     },
@@ -2279,7 +2264,7 @@
       "listedOrder": 3,
       "sourcePublishedAt": "2026-05-27T05:45:46.000Z",
       "firstSeenAt": "2026-07-30T03:37:40.514Z",
-      "lastSeenAt": "2026-12-15T19:39:31.351Z",
+      "lastSeenAt": "2026-12-16T11:49:16.132Z",
       "isNew": false,
       "official": true
     },
@@ -2299,7 +2284,7 @@
       "listedOrder": 4,
       "sourcePublishedAt": "2026-05-27T05:45:44.000Z",
       "firstSeenAt": "2026-09-01T05:20:11.140Z",
-      "lastSeenAt": "2026-12-15T19:39:31.351Z",
+      "lastSeenAt": "2026-12-16T11:49:16.132Z",
       "isNew": false,
       "official": true
     },
@@ -2319,7 +2304,7 @@
       "listedOrder": 5,
       "sourcePublishedAt": "2026-05-27T05:45:38.000Z",
       "firstSeenAt": "2026-09-01T05:20:11.140Z",
-      "lastSeenAt": "2026-12-15T19:39:31.351Z",
+      "lastSeenAt": "2026-12-16T11:49:16.132Z",
       "isNew": false,
       "official": true
     },
@@ -2339,7 +2324,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-05-27T05:45:36.000Z",
       "firstSeenAt": "2026-11-12T07:24:54.096Z",
-      "lastSeenAt": "2026-12-15T19:39:31.351Z",
+      "lastSeenAt": "2026-12-16T11:49:16.132Z",
       "isNew": false,
       "official": true
     },
@@ -2359,7 +2344,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-05-27T05:45:35.000Z",
       "firstSeenAt": "2026-07-30T03:37:40.515Z",
-      "lastSeenAt": "2026-12-15T19:39:31.351Z",
+      "lastSeenAt": "2026-12-16T11:49:16.132Z",
       "isNew": false,
       "official": true
     },
@@ -2379,7 +2364,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2026-05-27T05:45:33.000Z",
       "firstSeenAt": "2026-07-30T03:37:40.515Z",
-      "lastSeenAt": "2026-12-15T19:39:31.351Z",
+      "lastSeenAt": "2026-12-16T11:49:16.132Z",
       "isNew": false,
       "official": true
     },
@@ -2399,7 +2384,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-05-12T22:05:14.000Z",
       "firstSeenAt": "2026-12-02T21:43:27.183Z",
-      "lastSeenAt": "2026-12-15T19:39:31.522Z",
+      "lastSeenAt": "2026-12-16T11:49:16.414Z",
       "isNew": false,
       "official": true
     },
@@ -2419,7 +2404,7 @@
       "listedOrder": 6,
       "sourcePublishedAt": "2026-04-23T08:41:22.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.961Z",
-      "lastSeenAt": "2026-12-15T19:39:31.570Z",
+      "lastSeenAt": "2026-12-16T11:49:16.320Z",
       "isNew": false,
       "official": true
     },
@@ -2439,7 +2424,7 @@
       "listedOrder": 7,
       "sourcePublishedAt": "2026-04-09T11:28:03.000Z",
       "firstSeenAt": "2026-11-14T06:43:30.961Z",
-      "lastSeenAt": "2026-12-15T19:39:31.570Z",
+      "lastSeenAt": "2026-12-16T11:49:16.320Z",
       "isNew": false,
       "official": true
     },
@@ -2459,7 +2444,7 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2025-10-15T06:35:57.000Z",
       "firstSeenAt": "2026-10-21T05:00:46.631Z",
-      "lastSeenAt": "2026-12-15T19:39:31.570Z",
+      "lastSeenAt": "2026-12-16T11:49:16.320Z",
       "isNew": false,
       "official": true
     },
@@ -2479,15 +2464,15 @@
       "listedOrder": 8,
       "sourcePublishedAt": "2025-06-09T13:50:40.000Z",
       "firstSeenAt": "2026-12-08T11:01:22.603Z",
-      "lastSeenAt": "2026-12-15T19:39:31.523Z",
+      "lastSeenAt": "2026-12-16T11:49:16.414Z",
       "isNew": false,
       "official": true
     }
   ],
   "productCollection": {
-    "checkedAt": "2026-12-15T19:39:32.762Z",
+    "checkedAt": "2026-12-16T11:49:17.541Z",
     "totalItems": 104,
-    "newItems": 11,
+    "newItems": 13,
     "successfulStores": 11,
     "failedStores": 2,
     "stores": [
@@ -2663,8 +2648,8 @@
   "summary": {
     "totalItems": 35,
     "opportunityIndex": 95,
-    "riskIndex": 95,
-    "highPriority": 20
+    "riskIndex": 87,
+    "highPriority": 18
   },
   "errors": [
     {
@@ -2684,14 +2669,14 @@
   ],
   "signals": [
     {
-      "id": "5907939f6158",
-      "title": "12月15日潮宏基黄金价格1125元/克_综合资讯_期货",
-      "summary": "12月15日潮宏基黄金价格1125元/克_综合资讯_期货 &nbsp;&nbsp; 证券之星",
+      "id": "f41c3fb2746c",
+      "title": "12月16日潮宏基黄金价格1107元/克_综合资讯_期货",
+      "summary": "12月16日潮宏基黄金价格1107元/克_综合资讯_期货 &nbsp;&nbsp; 证券之星",
       "source": "潮宏基动态",
       "sourceId": "chj-company",
       "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pdkNBbTBSNGVNandjZEE3c1F0VktNR29UV0RkQlZSVzdITUNZUFJBbm1iUzJwQ0VsVUdhd3V1Y0FoNUNUbnBiMU9kYllBSEtZcUlPRWVRLXYwTEhDQk9GSA?oc=5",
-      "publishedAt": "2026-12-15T02:01:39.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YbzZMcTZvdjNacHN6cUJXOExqNDY0TFhaUjJjUVlySktpSVcwZ2E4bWdERF8xM1VxVkxnV3FQampCRDYyMF9tenBGYkNyYlZpeXJrNElMeFlTOEc5a2twSw?oc=5",
+      "publishedAt": "2026-12-16T02:01:40.000Z",
       "weight": 1.5,
       "category": "经营风险",
       "priority": "高",
@@ -2701,40 +2686,38 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "fa822d87a513",
-      "title": "12月13日潮宏基黄金价格1118元/克_综合资讯",
-      "summary": "12月13日潮宏基黄金价格1118元/克_综合资讯 &nbsp;&nbsp; 证券之星",
+      "id": "26ce8d654eca",
+      "title": "11月23日，潮宏基上涨4.80%，解码当前机构状态",
+      "summary": "11月23日，潮宏基上涨4.80%，解码当前机构状态 &nbsp;&nbsp; 9fzt.com",
       "source": "潮宏基动态",
       "sourceId": "chj-company",
       "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13OXNFekRGakcydVNTc0ZxVDlzSnZiZk9CVnNPYjNCNTgtYXhHaEI4U2E5cHV2enMtMk9ZVTdoN0tsZmlDM1JzeGpJSWtjb2xiWDVYU0xVUG1sQkMwdHFWajFkY2U?oc=5",
-      "publishedAt": "2026-12-13T02:00:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdDdZUHBZd05RZmpzN2lvUVpGb1VGbjZuUnA0VE9FTW0teGNET2F4ZmRrSjlnSjA0NGlTaW41cVhNOElDUk1uRlRfR1VNeUZLWVlDd2NpVXNhRjJGcFY2MmtxbXNiLVE1YnZsOUwxb3R0N3h1MWRfMTRNX2tsWjZsRDZKQQ?oc=5",
+      "publishedAt": "2026-12-15T15:11:50.000Z",
       "weight": 1.5,
-      "category": "经营风险",
+      "category": "战略机会",
       "priority": "高",
-      "score": 65,
-      "impact": "可能影响金价周期下的消费意愿、库存周转、加盟质量或经营现金流，需要前置跟踪。",
-      "action": "加入风险看板，补充内部经营指标后形成董事长周度预警。",
+      "score": 63,
+      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
+      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "1380acc048d1",
-      "title": "Pandora 官方更新入口",
-      "summary": "Act I is a limited-edition freshwater pearl collection, co-created with renowned British stylist Harry Lambert. / The carbon footprint of Pandora’s lab-grown diamonds is around 90% lower than mined alternatives. / 2026 Pandora Investor Relations Media Relations Sustainability Careers About Pandora",
-      "source": "Pandora官网",
-      "sourceId": "pandora",
-      "group": "competitor",
-      "url": "https://www.pandoragroup.com/media/press-releases",
-      "publishedAt": "2026-12-15T19:39:28.361Z",
-      "weight": 1.25,
-      "official": true,
-      "focus": "串饰、培育钻石、全球新品、可持续",
-      "category": "竞品观察",
-      "priority": "中",
-      "score": 60,
-      "impact": "可用于判断竞品在产品、渠道、品牌表达和年轻化上的动作，避免同质化竞争。",
-      "action": "纳入竞品周报，拆解其新品、渠道、传播和价格带动作。",
-      "confidence": "竞品官方网站，需人工复核页面更新"
+      "id": "4fd33d21e892",
+      "title": "股票行情快报：潮宏基（002345）12月15日主力资金净卖出4301.12万元_主力研究",
+      "summary": "股票行情快报：潮宏基（002345）12月15日主力资金净卖出4301.12万元_主力研究 &nbsp;&nbsp; 证券之星",
+      "source": "潮宏基动态",
+      "sourceId": "chj-company",
+      "group": "company",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05QjFCSzVyR1RzM1RrTlNzTWl0bmhHU1otZTRwOGcxWGktMkVhc21haWRZV2YyS2RDQV95ZW9QRTBKOVItMjJEdUs1Yi14UVJScWtNQ2tyeTlHcE52clpkNF93?oc=5",
+      "publishedAt": "2026-12-15T12:23:44.000Z",
+      "weight": 1.5,
+      "category": "战略机会",
+      "priority": "高",
+      "score": 63,
+      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
+      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
+      "confidence": "公开网络情报，需人工复核"
     },
     {
       "id": "8869007c1ef6",
@@ -2744,10 +2727,29 @@
       "sourceId": "swarovski",
       "group": "competitor",
       "url": "https://www.swarovski.com/",
-      "publishedAt": "2026-12-15T19:39:27.674Z",
+      "publishedAt": "2026-12-16T11:49:12.743Z",
       "weight": 1.25,
       "official": true,
       "focus": "国际轻奢、视觉符号、礼赠与零售体验",
+      "category": "竞品观察",
+      "priority": "中",
+      "score": 60,
+      "impact": "可用于判断竞品在产品、渠道、品牌表达和年轻化上的动作，避免同质化竞争。",
+      "action": "纳入竞品周报，拆解其新品、渠道、传播和价格带动作。",
+      "confidence": "竞品官方网站，需人工复核页面更新"
+    },
+    {
+      "id": "1380acc048d1",
+      "title": "Pandora 官方更新入口",
+      "summary": "Act I is a limited-edition freshwater pearl collection, co-created with renowned British stylist Harry Lambert. / The carbon footprint of Pandora’s lab-grown diamonds is around 90% lower than mined alternatives. / 2026 Pandora Investor Relations Media Relations Sustainability Careers About Pandora",
+      "source": "Pandora官网",
+      "sourceId": "pandora",
+      "group": "competitor",
+      "url": "https://www.pandoragroup.com/media/press-releases",
+      "publishedAt": "2026-12-16T11:49:12.621Z",
+      "weight": 1.25,
+      "official": true,
+      "focus": "串饰、培育钻石、全球新品、可持续",
       "category": "竞品观察",
       "priority": "中",
       "score": 60,
@@ -2763,7 +2765,7 @@
       "sourceId": "ctf",
       "group": "competitor",
       "url": "https://www.ctf.com.cn/zh-hans/about/index.html",
-      "publishedAt": "2026-12-15T19:39:27.421Z",
+      "publishedAt": "2026-12-16T11:49:12.483Z",
       "weight": 1.25,
       "official": true,
       "focus": "产品、门店网络、财务表现、品牌年轻化",
@@ -2782,7 +2784,7 @@
       "sourceId": "chow-tai-seng",
       "group": "competitor",
       "url": "https://www.chowtaiseng.com/",
-      "publishedAt": "2026-12-15T19:39:27.236Z",
+      "publishedAt": "2026-12-16T11:49:11.869Z",
       "weight": 1.25,
       "official": true,
       "focus": "东方美学产品、门店规模、品牌合作",
@@ -2896,20 +2898,20 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "0b105e6f7bb5",
-      "title": "三十而立，熠熠生辉 | 潮宏基华东首家非遗工艺馆登录IFC",
-      "summary": "三十而立，熠熠生辉 | 潮宏基华东首家非遗工艺馆登录IFC &nbsp;&nbsp; 中国日报网",
+      "id": "e4a762db0b1f",
+      "title": "“规模陷阱”背后，潮宏基赴港上市卡壳",
+      "summary": "“规模陷阱”背后，潮宏基赴港上市卡壳 &nbsp;&nbsp; 21财经",
       "source": "潮宏基动态",
       "sourceId": "chj-company",
       "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qSEN4Tm9KX0xGWXZNOTRPMjFEZTVZa0ZFdFhubWNRUzRuUjk0dFhqSDdOREtoZ3BtNmJYTFMwMDNMdzlzM0lHeTRFWEI2N05YUGRCY1Q0MEtTWW1hb0psem84dFYxV0IxaU1VYUswV1VjNEpxOWQ0TU9hbmE?oc=5",
-      "publishedAt": "2026-05-19T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMkplYmJxaGk5aWdxZGk1M3BBNGJaUGpUeDBoZ2lBVnB4dnpUVDBTWE5wTFdCM3prM09NVHoxWXJCWWE1cXhmLW9mLXVZNW5wTEdibUFyZzZXenBaNjJ3alRvRjJEU0ttZVRjSGFhX1RHMk5ucjlyM0YtVWhPeXZEWnJBbUdMZFFjQnQ5c3F6Zw?oc=5",
+      "publishedAt": "2026-03-20T07:00:00.000Z",
       "weight": 1.5,
-      "category": "战略机会",
+      "category": "资本市场",
       "priority": "高",
       "score": 41,
-      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
-      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
+      "impact": "可服务港股 IPO 叙事、投资者沟通和公司增长质量表达。",
+      "action": "整理为资本市场观察，评估对港股 IPO 叙事和投资者问答的影响。",
       "confidence": "公开网络情报，需人工复核"
     },
     {
@@ -2998,20 +3000,20 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
-      "id": "fff5b2572b01",
-      "title": "金价破5000美元银价超100美元 挂牌当商珠宝商股价水涨船高",
-      "summary": "金价破5000美元银价超100美元 挂牌当商珠宝商股价水涨船高 &nbsp;&nbsp; 联合早报",
-      "source": "东南亚珠宝与黄金市场",
-      "sourceId": "sea-expansion",
-      "group": "overseas",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yY3ZzRDdwMFlUVjdHMXpBWXJEZjVjNmNnbWExczB4M2dTSk0yRTY2bHpmUmV4eHFZOWF2bjRYalJrODRQZGktOGE1MUZQS1daaEZ2bTIxdzdmVXM2TUxZUF9xVmY1RUpWLVpkMC1kRm1KQ3M?oc=5",
-      "publishedAt": "2026-01-27T08:00:00.000Z",
-      "weight": 1.2,
-      "category": "经营风险",
-      "priority": "高",
-      "score": 36,
-      "impact": "可能影响金价周期下的消费意愿、库存周转、加盟质量或经营现金流，需要前置跟踪。",
-      "action": "加入风险看板，补充内部经营指标后形成董事长周度预警。",
+      "id": "4a4eb8af0560",
+      "title": "沁珠宝2026马年生肖新品上市，以东方美学注入马年吉运",
+      "summary": "沁珠宝2026马年生肖新品上市，以东方美学注入马年吉运 &nbsp;&nbsp; TOM",
+      "source": "珠宝新品与消费趋势",
+      "sourceId": "jewelry-trend",
+      "group": "trend",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00VW12TV8zbE5mRE5CeGlJQml6TnIwS2M2SzdPZXFjbllTcE1pTzF4TGVsMElMX21aT0xieklZak5kX1EyNk5JLS1fckxjS3ZQZllfQzVB?oc=5",
+      "publishedAt": "2025-12-27T08:00:00.000Z",
+      "weight": 1.15,
+      "category": "战略机会",
+      "priority": "中高",
+      "score": 40,
+      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
+      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
       "confidence": "公开网络情报，需人工复核"
     },
     {
@@ -3046,40 +3048,6 @@
       "score": 36,
       "impact": "有助于判断海外市场的客群、产品、价格带和内容表达是否具备复制价值。",
       "action": "沉淀国家市场假设卡，并标注需要业务部门验证的数据。",
-      "confidence": "公开网络情报，需人工复核"
-    },
-    {
-      "id": "24dc1a0e8eba",
-      "title": "潮汕父子的百亿金店，潮宏基难掩高存货焦虑",
-      "summary": "潮汕父子的百亿金店，潮宏基难掩高存货焦虑 &nbsp;&nbsp; 21财经",
-      "source": "潮宏基动态",
-      "sourceId": "chj-company",
-      "group": "company",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUt5OVU2b2wzWVRITVZhbV9qbnNqQU1ma0w0d3Y0VWNlcGpsZU9WMjJFelEzM2J2Q2pGcnFNN21YWEE4RGxkc0E1Tng0bk5yZjZ5QlgxM1JzVjJvMnRsNjRaMUxqZlNzLWI1cEVXWDRkT29iTm1uVE5DbW96ZVNqSDIwTkxWZTkzc0Z2ZjZTMA?oc=5",
-      "publishedAt": "2026-04-28T07:00:00.000Z",
-      "weight": 1.5,
-      "category": "战略机会",
-      "priority": "高",
-      "score": 35,
-      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
-      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
-      "confidence": "公开网络情报，需人工复核"
-    },
-    {
-      "id": "c924dab2aaaf",
-      "title": "金饰克价重返1100元时代 普通人如何理性应对金价波动",
-      "summary": "金饰克价重返1100元时代 普通人如何理性应对金价波动 &nbsp;&nbsp; eu.36kr.com",
-      "source": "金价与黄金消费",
-      "sourceId": "gold-price",
-      "group": "macro",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jU2pmeUszMXJ2ek04MFB2Y1pGbDRwdmVremUtZGhNVXlmeHJkTTdKdWJfTE5QZ2hWTm1VcWw5ZkJOQjZKLW5YckhtSWMzY1NnMW1v?oc=5",
-      "publishedAt": "2026-11-29T15:59:00.000Z",
-      "weight": 1.3,
-      "category": "经营风险",
-      "priority": "高",
-      "score": 34,
-      "impact": "可能影响金价周期下的消费意愿、库存周转、加盟质量或经营现金流，需要前置跟踪。",
-      "action": "加入风险看板，补充内部经营指标后形成董事长周度预警。",
       "confidence": "公开网络情报，需人工复核"
     },
     {
@@ -3253,6 +3221,40 @@
       "confidence": "公开网络情报，需人工复核"
     },
     {
+      "id": "c908cb93bce5",
+      "title": "当黄金被卖成爱马仕：开始挑客人了",
+      "summary": "当黄金被卖成爱马仕：开始挑客人了 &nbsp;&nbsp; 新京报",
+      "source": "金价与黄金消费",
+      "sourceId": "gold-price",
+      "group": "macro",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jalVTMGE0OXhnc0g0SmhOY2UweEdTTi1waV9samJnRlcwMVpDLU45RnVBUUM0ZzVTd0NkeThJLUJSTkZZLTAtR3dVdDkzV0ZjcExTenVkUEpPdjNtN1ItY1VR?oc=5",
+      "publishedAt": "2026-01-06T08:00:00.000Z",
+      "weight": 1.3,
+      "category": "战略机会",
+      "priority": "中高",
+      "score": 28,
+      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
+      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
+      "confidence": "公开网络情报，需人工复核"
+    },
+    {
+      "id": "5d0dd931691f",
+      "title": "2大马男子 涉狮城当钱骡落网",
+      "summary": "2大马男子 涉狮城当钱骡落网 &nbsp;&nbsp; China Press",
+      "source": "东南亚珠宝与黄金市场",
+      "sourceId": "sea-expansion",
+      "group": "overseas",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSU9uSXFwSjJheGFQdjZ0N2dwR0FVZnROd3RpQnktYnM3WXVJS0dKLWxVWmRscjczd1BMU1RaZ2xzTkVpTUlDVy1IVkNKb1Y5MjZsUFhUQWxrYnpsc25EUHdKNTE3T2s2eUlHY01yNjJZbUtVZG5TQmxFaFB3OWEyXzlyUWc3Y1dEQkNnOHA2YzkzVUN4V2dXeEFwcVBRSTZZZ2tqVDdGaDE2M2hHTFBRYWhNM2dXX0F4bW1ZSU0yRkNrNEFDWTlMSWo0VFZuU1ltN0Q1eFhCS21SVzlzczdWOXRkTUo?oc=5",
+      "publishedAt": "2026-10-15T07:00:00.000Z",
+      "weight": 1.2,
+      "category": "战略机会",
+      "priority": "中",
+      "score": 24,
+      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
+      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
+      "confidence": "公开网络情报，需人工复核"
+    },
+    {
       "id": "304b62c46f47",
       "title": "焕彩35载，为爱盛放｜六福珠宝35年的“盛放”跃迁_行业动态",
       "summary": "焕彩35载，为爱盛放｜六福珠宝35年的“盛放”跃迁_行业动态 &nbsp;&nbsp; 投资界",
@@ -3261,23 +3263,6 @@
       "group": "trend",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mUzU0LTFFNXFkUHNyQjI0b3JRUTVRcnlLUFY2STduVElMQnRRQi1MV0gzRVE0Q2JFMnJFRnRmMUJzQ3RDaG1sR0ZzMEZWX0RhMUZzTm1LVXQ?oc=5",
       "publishedAt": "2026-09-18T07:00:00.000Z",
-      "weight": 1.15,
-      "category": "战略机会",
-      "priority": "中高",
-      "score": 22,
-      "impact": "可能强化潮宏基在东方美学、时尚黄金、年轻化内容和礼赠场景中的差异化机会。",
-      "action": "进入战略机会池，判断是否需要形成专题研究或会议议题。",
-      "confidence": "公开网络情报，需人工复核"
-    },
-    {
-      "id": "4f60261a108f",
-      "title": "东方高奢新坐标｜君佩黄金杭州大厦启幕，以珠宝级黄金定义东方新奢",
-      "summary": "东方高奢新坐标｜君佩黄金杭州大厦启幕，以珠宝级黄金定义东方新奢 &nbsp;&nbsp; 中国日报网",
-      "source": "珠宝新品与消费趋势",
-      "sourceId": "jewelry-trend",
-      "group": "trend",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hRm5mMHQxLWh3NWFSVk9OZEtJX3NDT1ZxbVk1M1hUbXpWN255ZUVwcXNMVlQ3WGZWTzRibnQzeldIb3o4Z0g4WjAxQVBPeUNCbUt1QlQ2RFhybnVnM25LYzF3aTJfOTFabGxXcTE0bV9INzRNVDBPTkY3Q2Q?oc=5",
-      "publishedAt": "2026-04-21T07:00:00.000Z",
       "weight": 1.15,
       "category": "战略机会",
       "priority": "中高",
